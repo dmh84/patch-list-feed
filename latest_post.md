@@ -41,6 +41,29 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 ---
 
+## November 28, 2026
+
+### New Source
+
+- [**Zensetting**](https://morphe.software/add-source?github=MrZen287/zensetting-patches)
+  - [Zalo](https://morphe-patches.software/?app=com.zing.zalo#whats-new)
+
+### New Apps
+
+- **Arkert**
+  - [kicker](https://morphe-patches.software/?app=com.netbiscuits.kicker#whats-new)
+- **Hxreborn**
+  - [Air Explorer](https://morphe-patches.software/?app=com.mobile.airexplorer#whats-new)
+  - [Chollometro](https://morphe-patches.software/?app=com.chollometro#whats-new)
+  - [Medal](https://morphe-patches.software/?app=tv.medal.recorder#whats-new)
+  - [Pepper](https://morphe-patches.software/?app=com.pepperdeals#whats-new)
+  - [Spike Stats - Valorant Tracker](https://morphe-patches.software/?app=crocusgames.com.spikestats#whats-new)
+  - [Walpy - Wallpapers](https://morphe-patches.software/?app=com.feresr.walpy#whats-new)
+  - [what3words](https://morphe-patches.software/?app=com.what3words.android#whats-new)
+  - [Write It! - Learn Languages](https://morphe-patches.software/?app=com.jernung.writeit.android#whats-new)
+- **RikoDEV**
+  - [OLX](https://morphe-patches.software/?app=pl.tablica#whats-new)
+
 ## November 27, 2026
 
 ### New Sources
@@ -496,28 +519,13 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 - [**Dyno0311**](https://morphe.software/add-source?github=Dyno0311/dyno-patches)
   - [CamScanner](https://morphe-patches.software/?app=com.intsig.camscanner#whats-new)
 - [**Gitmyasm**](https://morphe.software/add-source?github=gitmyasm/Patches-)
-- [**h19e8p**](https://morphe.software/add-source?github=h19e8p/h19e8p-patches)
-  - [X](https://morphe-patches.software/?app=com.twitter.android#whats-new)
 - [**Ra1nify**](https://morphe.software/add-source?github=ra1nify/f4t)
   - [Bilibili](https://morphe-patches.software/?app=tv.danmaku.bili#whats-new)
   - [Oplus Keyboard](https://morphe-patches.software/?app=com.oplus.keyboard#whats-new)
   - [VirtualTablet](https://morphe-patches.software/?app=com.sunnysidesoft.VirtualTablet.lite#whats-new)
-- [**Selim-Durmus**](https://morphe.software/add-source?github=selim-durmus/ungoogled-maps-local-enhancements)
-  - [Google Maps](https://morphe-patches.software/?app=com.google.android.apps.maps#whats-new)
-- [**Tokudai-vs**](https://morphe.software/add-source?github=tokudai-vs/tokudai-patches)
-  - [MyGate](https://morphe-patches.software/?app=com.mygate.user#whats-new)
-- [**xhyxfxxc**](https://morphe.software/add-source?github=xhyxfxxc/tx-public-patches)
-  - [Send Anywhere](https://morphe-patches.software/?app=com.estmob.android.sendanywhere#whats-new)
-- [**Xiliav**](https://morphe.software/add-source?github=xiliav/bens-morphe-patches)
-  - [Citizen](https://morphe-patches.software/?app=sp0n.citizen#whats-new)
-  - [Transit](https://morphe-patches.software/?app=com.thetransitapp.droid#whats-new)
 
 ### New Apps
 
-- **Akkay-Dev**
-  - [AdGuard](https://morphe-patches.software/?app=com.adguard.android#whats-new)
-- **Amfakh**
-  - [Muslim Pro](https://morphe-patches.software/?app=com.bitsmedia.android.muslimpro#whats-new)
 - **DanielTheManiel**
   - [Raid Party](https://morphe-patches.software/?app=net.tinywhale.remote#whats-new)
 - **Legendsciber**
@@ -535,10 +543,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Ultimate USB](https://morphe-patches.software/?app=com.mixapplications.ultimateusb#whats-new)
 - **Xtra**
   - Cosmic Watch
-  - MT Manager
   - Solar Walk 2
-- **Zimza1abim**
-  - [Orca](https://morphe-patches.software/?app=dev.orca.app#whats-new)
 
 ## November 20, 2026
 
