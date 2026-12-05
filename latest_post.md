@@ -41,6 +41,23 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 ---
 
+## December 5, 2026
+
+### New Source
+
+- [**NotknownnA**](https://morphe.software/add-source?github=NotknownnA/KnownnPatches)
+  - [Battery Guru](https://morphe-patches.software/?app=com.paget96.batteryguru#whats-new)
+  - [Smart Launcher](https://morphe-patches.software/?app=ginlemon.flowerfree#whats-new)
+
+### New Apps
+
+- **GinDoki19**
+  - [fctv33](https://morphe-patches.software/?app=com.fctv77.app#whats-new)
+- **MiguelNinja19**
+  - [Emulador GBA - Jogos Retro](https://morphe-patches.software/?app=com.emulator.gba.gbcfree.gameboyadvance#whats-new)
+- **Shuhaibnc**
+  - [Instagram Lite](https://morphe-patches.software/?app=com.instagram.lite#whats-new)
+
 ## December 4, 2026
 
 ### New Sources
@@ -59,7 +76,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 - **d0nj**
   - [ONLYOFFICE Documents](https://morphe-patches.software/?app=com.onlyoffice.documents#whats-new)
 - **HaiGH-Space**
-  - [Snap Translate](https://morphe-patches.software/?app=com.tap_to_translate.snap_translate#whats-new)
+  - [Tap Translate Screen - EZ Screen Translator](https://morphe-patches.software/?app=com.tap_to_translate.snap_translate#whats-new)
 - **Heval**
   - [Yara Kids](https://morphe-patches.software/?app=com.yarakids.game_learning_kids#whats-new)
 - **Mmenzyns**
@@ -379,19 +396,15 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 - [**HaiGH-Space**](https://morphe.software/add-source?github=HaiGH-Space/morphe-patches)
   - [Duolingo](https://morphe-patches.software/?app=com.duolingo#whats-new)
   - [Nova Launcher](https://morphe-patches.software/?app=com.teslacoilsw.launcher#whats-new)
-  - [Snap Translate](https://morphe-patches.software/?app=com.tap_to_translate.snap_translate#whats-new)
+  - [Tap Translate Screen - EZ Screen Translator](https://morphe-patches.software/?app=com.tap_to_translate.snap_translate#whats-new)
   - [WPS Office](https://morphe-patches.software/?app=cn.wps.moffice_eng#whats-new)
 - [**OsamuDazai666**](https://morphe.software/add-source?github=OsamuDazai666/stremio-skip-intro)
   - [Stremio](https://morphe-patches.software/?app=com.stremio.one#whats-new)
 - [**RyuuseiAkira Locket**](https://morphe.software/add-source?github=RyuuseiAkira/locket-patches)
   - [Locket Widget](https://morphe-patches.software/?app=com.locket.Locket#whats-new)
-- [**Zensetting**](https://morphe.software/add-source?github=MrZen287/zensetting-patches)
-  - [Zalo](https://morphe-patches.software/?app=com.zing.zalo#whats-new)
 
 ### New Apps
 
-- **Arkert**
-  - [kicker](https://morphe-patches.software/?app=com.netbiscuits.kicker#whats-new)
 - **Franticg33k patches**
   - [Monitor & Control](https://morphe-patches.software/?app=jp.co.sony.playmemoriesmobile.proremote#whats-new)
 - **Gogamid**
@@ -421,8 +434,6 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Write It! - Learn Languages](https://morphe-patches.software/?app=com.jernung.writeit.android#whats-new)
 - **MobilKincstár**
   - [Rivo](https://morphe-patches.software/?app=com.grinch.rivo4#whats-new)
-- **RikoDEV**
-  - [OLX](https://morphe-patches.software/?app=pl.tablica#whats-new)
 - **Ser1-1y**
   - [Yandex Keyboard](https://morphe-patches.software/?app=ru.yandex.androidkeyboard#whats-new)
 
