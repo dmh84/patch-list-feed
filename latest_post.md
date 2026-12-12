@@ -41,12 +41,22 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 ---
 
+## December 12, 2026
+
+### New Apps
+
+- **Darkfakinaway69**
+  - [Spotify (BYD Multi Patcher)](https://morphe-patches.software/?app=com.spotify.musia#whats-new)
+- **HaiGH-Space**
+  - [Foxit PDF Editor](https://morphe-patches.software/?app=com.foxit.mobile.pdf.lite#whats-new)
+- **Sjshb57**
+  - [百度地图](https://morphe-patches.software/?app=com.baidu.BaiduMap#whats-new)
+
 ## December 11, 2026
 
 ### New Sources
 
 - [**C0ldF**](https://morphe.software/add-source?github=C0ldF/ColfF_patches)
-  - [Afya Whitebook](https://morphe-patches.software/?app=com.medprescricao#whats-new)
   - [Sticker.ly](https://morphe-patches.software/?app=com.snowcorp.stickerly.android#whats-new)
 - [**Enigma**](https://morphe.software/add-source?github=Deeven-Seru/enigma)
   - [Gboard](https://morphe-patches.software/?app=com.google.android.inputmethod.latin#whats-new)
@@ -57,6 +67,10 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Ring](https://morphe-patches.software/?app=com.ringapp#whats-new)
 - [**Leoo0x1**](https://morphe.software/add-source?github=Leoo0x1/morphe-patches)
   - [Discord](https://morphe-patches.software/?app=com.discord#whats-new)
+  - [Pixel Camera](https://morphe-patches.software/?app=com.google.android.GoogleCamera#whats-new)
+  - [WhatsApp](https://morphe-patches.software/?app=com.whatsapp#whats-new)
+- [**Penguin Gboard**](https://morphe.software/add-source?github=pengusto/penguin-gboard)
+  - [Gboard](https://morphe-patches.software/?app=com.google.android.inputmethod.latin#whats-new)
 
 ### New Apps
 
@@ -77,13 +91,18 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 - **Kabukabu-A11y**
   - [Gboard](https://morphe-patches.software/?app=com.google.android.inputmethod.latin#whats-new)
 - **Rimixyz**
+  - [Action Notch](https://morphe-patches.software/?app=com.androxus.touchthenotch#whats-new)
+  - [Sleep Cycle](https://morphe-patches.software/?app=com.northcube.sleepcycle#whats-new)
   - [The Catapult 2](https://morphe-patches.software/?app=com.byv.TheCatapult2#whats-new)
   - [TheNotch](https://morphe-patches.software/?app=com.dattatech.thenotch#whats-new)
 - **Smtgpm**
   - [Le Monde](https://morphe-patches.software/?app=com.lemonde.androidapp#whats-new)
   - [WeatherPro](https://morphe-patches.software/?app=com.mg.android#whats-new)
 - **Toidicakhia**
+  - [W3Schools](https://morphe-patches.software/?app=com.w3schools.app.prod#whats-new)
   - [WiFi Master](https://morphe-patches.software/?app=com.halo.wifikey.wifilocating#whats-new)
+- **XBadFellaX**
+  - [Wispr Flow](https://morphe-patches.software/?app=com.wispr.flowapp#whats-new)
 
 ## December 10, 2026
 
@@ -263,6 +282,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [vomic漫](https://morphe-patches.software/?app=vomic.v1#whats-new)
   - [小米音乐](https://morphe-patches.software/?app=com.miui.player#whats-new)
   - [微博国际版](https://morphe-patches.software/?app=com.weico.international#whats-new)
+  - [百度地图](https://morphe-patches.software/?app=com.baidu.BaiduMap#whats-new)
 - [**Sunbird-Tools**](https://morphe.software/add-source?github=sunbird-tools/morphe-patches)
   - [Discord](https://morphe-patches.software/?app=com.discord#whats-new)
 - [**Vtsalparmar**](https://morphe.software/add-source?github=Vtsalparmar/blinkit-morphe-patches)
@@ -314,6 +334,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 - [**Darkfakinaway69**](https://morphe.software/add-source?github=darkfakinaway69/byd-app-morphe-patches)
   - [Files by Google](https://morphe-patches.software/?app=com.google.android.apps.nbu.files#whats-new)
   - [Google Maps Automotive](https://morphe-patches.software/?app=com.google.android.apps.maps#whats-new)
+  - [Spotify (BYD Multi Patcher)](https://morphe-patches.software/?app=com.spotify.musia#whats-new)
   - [YouTube Music](https://morphe-patches.software/?app=com.google.android.apps.youtube.music#whats-new)
 - [**GinDoki19**](https://morphe.software/add-source?github=ginDoki19/GinArena-patch)
   - [1DM](https://morphe-patches.software/?app=idm.internet.download.manager#whats-new)
