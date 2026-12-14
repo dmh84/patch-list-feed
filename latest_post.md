@@ -41,6 +41,20 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 ---
 
+## December 14, 2026
+
+### New Sources
+
+- [**Ben-111**](https://morphe.software/add-source?github=ben-111/moovit-patches)
+  - [Moovit](https://morphe-patches.software/?app=com.tranzmate#whats-new)
+- [**Prat89**](https://morphe.software/add-source?github=prat89/Yi-Home-Patches)
+  - [YI Home](https://morphe-patches.software/?app=com.ants360.yicamera.international#whats-new)
+
+### New App
+
+- **Timtkdb**
+  - [Vivi Music](https://morphe-patches.software/?app=com.vivi.vivimusic#whats-new)
+
 ## December 13, 2026
 
 ### New Sources
@@ -50,12 +64,21 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Freenotes](https://morphe-patches.software/?app=ai.note.notepad.memo.journal.freenote#whats-new)
 - [**BakaUsopp**](https://morphe.software/add-source?github=BakaUsopp/GodUsopp)
   - [Netflix](https://morphe-patches.software/?app=com.netflix.mediaclient#whats-new)
+- [**Dangleh**](https://morphe.software/add-source?github=dangleh/chotot-patches)
+  - [Cho Tot](https://morphe-patches.software/?app=com.chotot.vn#whats-new)
+- [**Hayul**](https://morphe.software/add-source?github=huni-ee/hayul-patches)
+  - [Termux](https://morphe-patches.software/?app=com.termux#whats-new)
+- [**Hayul Reddit**](https://morphe.software/add-source?github=pholcroft/reddit-reader-morphe-source)
+  - [Reddit](https://morphe-patches.software/?app=com.reddit.frontpage#whats-new)
+- **MeridianFresco**
 - [**Romphe**](https://morphe.software/add-source?gitlab=romphe/patches)
   - [Amazon Shopping](https://morphe-patches.software/?app=com.amazon.mShop.android.shopping#whats-new)
   - [bergfex/Ski](https://morphe-patches.software/?app=com.bergfex.mobile.android#whats-new)
   - [Drops: Language Learning Games](https://morphe-patches.software/?app=com.languagedrops.drops.international#whats-new)
   - [Moneta](https://morphe-patches.software/?app=currency.converter.moneta#whats-new)
   - [Slopes](https://morphe-patches.software/?app=com.consumedbycode.slopes#whats-new)
+- [**TylerPauley**](https://morphe.software/add-source?github=TylerPauley/patches)
+  - [Paprika 4](https://morphe-patches.software/?app=com.hindsightlabs.paprika.android.v3#whats-new)
 
 ### New Apps
 
@@ -64,24 +87,32 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 - **AlexandreL**
   - [Wim Hof Method](https://morphe-patches.software/?app=nl.deckeron.apps.innerfire#whats-new)
 - **Android TV**
-  - com.mitelelite
+  - tv.accedo.mitele_xdk
+  - [YouTube TV](https://morphe-patches.software/?app=com.google.android.youtube.tvunplugged#whats-new)
 - **Bensonheimer992**
   - [3CX](https://morphe-patches.software/?app=com.tcx.sipphone14#whats-new)
+- **Frednickler**
+  - [Stab Premium](https://morphe-patches.software/?app=com.maz.combo3891#whats-new)
 - **HaiGH-Space**
   - [Gaminik](https://morphe-patches.software/?app=com.gaminik.i18n#whats-new)
   - [Video Converter](https://morphe-patches.software/?app=com.inverseai.video_converter#whats-new)
 - **Hajs110208**
   - [슈퍼로찌](https://morphe-patches.software/?app=com.ltlk#whats-new)
+- **Hushfacebook**
+  - [Facebook Lite](https://morphe-patches.software/?app=com.facebook.lite#whats-new)
 - **Hxreborn**
   - [Chipolo](https://morphe-patches.software/?app=chipolo.net.v3#whats-new)
 - **iAmGodKiller**
   - [Brave](https://morphe-patches.software/?app=com.brave.browser#whats-new)
 - **k4z3x0r**
+  - [Facebook Lite](https://morphe-patches.software/?app=com.facebook.lite#whats-new)
   - [Instagram](https://morphe-patches.software/?app=com.instagram.android#whats-new)
 - **Loki**
   - [Cricbuzz](https://morphe-patches.software/?app=com.cricbuzz.android#whats-new)
 - **NoPro200**
   - [AirConsole — Multiplayer games](https://morphe-patches.software/?app=com.airconsole.controller#whats-new)
+- **PatchLab**
+  - [YouTube for Android TV](https://morphe-patches.software/?app=com.google.android.youtube.tv#whats-new)
 - **Semicoloncolonel Mobile**
   - [7-Eleven](https://morphe-patches.software/?app=com.sei.android#whats-new)
   - [Amazon Alexa](https://morphe-patches.software/?app=com.amazon.dee.app#whats-new)
@@ -146,6 +177,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 - [**Kaveet**](https://morphe.software/add-source?github=kaveet/morphe-patches)
   - [Ring](https://morphe-patches.software/?app=com.ringapp#whats-new)
 - [**Leoo0x1**](https://morphe.software/add-source?github=Leoo0x1/morphe-patches)
+  - [__universal__](https://morphe-patches.software/?app=__universal__#whats-new)
   - [Discord](https://morphe-patches.software/?app=com.discord#whats-new)
 - [**Penguin Gboard**](https://morphe.software/add-source?github=pengusto/penguin-gboard)
   - [Gboard](https://morphe-patches.software/?app=com.google.android.inputmethod.latin#whats-new)
@@ -193,6 +225,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [OpenRice 開飯喇](https://morphe-patches.software/?app=com.openrice.android#whats-new)
   - [穿梭](https://morphe-patches.software/?app=com.fobwifi.normal#whats-new)
 - [**k4z3x0r**](https://morphe.software/add-source?github=k4z3x0r/kazexor-patches)
+  - [Facebook Lite](https://morphe-patches.software/?app=com.facebook.lite#whats-new)
   - [Google Maps](https://morphe-patches.software/?app=com.google.android.apps.maps#whats-new)
   - [Google Photos](https://morphe-patches.software/?app=com.google.android.apps.photos#whats-new)
   - [Instagram](https://morphe-patches.software/?app=com.instagram.android#whats-new)
@@ -460,7 +493,6 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [nicoid](https://morphe-patches.software/?app=com.sauzask.nicoid#whats-new)
 - [**Sayan201 Instagram**](https://morphe.software/add-source?github=Sayan201/jellyfinsta-morphe)
   - [Instagram](https://morphe-patches.software/?app=com.instagram.android#whats-new)
-  - [Twitter](https://morphe-patches.software/?app=com.twitter.android#whats-new)
 - [**Segfawlt**](https://morphe.software/add-source?github=segfawlt/morphe-patches-zalo)
   - [Zalo](https://morphe-patches.software/?app=com.zing.zalo#whats-new)
 - [**ShreeyansB**](https://morphe.software/add-source?github=ShreeyansB/morphe-patches)
@@ -490,7 +522,6 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 - **Gitmyasm**
   - [Xmind](https://morphe-patches.software/?app=net.xmind.doughnut#whats-new)
 - **HaiGH-Space**
-  - [Locus Map](https://morphe-patches.software/?app=menion.android.locus#whats-new)
   - [Pitch Trainer](https://morphe-patches.software/?app=com.eartraining.pitchtrainer#whats-new)
   - [Simply Piano](https://morphe-patches.software/?app=com.joytunes.simplypiano#whats-new)
 - **Hxreborn**
@@ -537,8 +568,6 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [X](https://morphe-patches.software/?app=com.twitter.android#whats-new)
 - **Solvo37**
   - [VK Video](https://morphe-patches.software/?app=com.vk.vkvideo#whats-new)
-- **The-Nelsonator**
-  - [Boost for Reddit](https://morphe-patches.software/?app=com.rubenmayayo.reddit#whats-new)
 - **Unknown-1214**
   - [YouTube Music](https://morphe-patches.software/?app=com.google.android.apps.youtube.music#whats-new)
 - **XBadFellaX**
@@ -585,24 +614,3 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Obsidian](https://morphe-patches.software/?app=md.obsidian#whats-new)
 - **RAZORRZR0**
   - [GTA: SA (classic)](https://morphe-patches.software/?app=com.rockstargames.gtasa#whats-new)
-
-## December 4, 2026
-
-### New Sources
-
-- [**Deernet**](https://morphe.software/add-source?github=deernet/Patched_APKs_by_Claude)
-  - [YouTube Music](https://morphe-patches.software/?app=com.google.android.apps.youtube.music#whats-new)
-- [**Viktormax3**](https://morphe.software/add-source?github=viktormax3/Mincarpatch)
-  - [Carmin](https://morphe-patches.software/?app=com.min.car#whats-new)
-
-### New Apps
-
-- **HaiGH-Space**
-  - [Tap Translate Screen - EZ Screen Translator](https://morphe-patches.software/?app=com.tap_to_translate.snap_translate#whats-new)
-- **Mmenzyns**
-  - [PeptIQ](https://morphe-patches.software/?app=com.krischase.peptiq#whats-new)
-- **Semicoloncolonel TV**
-  - [AMC+](https://morphe-patches.software/?app=com.amcplus.amcandroidtv#whats-new)
-  - [Zattoo](https://morphe-patches.software/?app=com.zattoo.player#whats-new)
-- **Zimza1abim**
-  - [Brave Nightly](https://morphe-patches.software/?app=com.brave.browser_nightly#whats-new)
