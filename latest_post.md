@@ -41,7 +41,51 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 ---
 
+## December 17, 2026
+
+### New Source
+
+- **Yosarso**
+
+### New App
+
+- **Wouter0100**
+  - [Dawarich](https://morphe-patches.software/?app=app.dawarich.Dawarich#whats-new)
+
 ## December 16, 2026
+
+### New Sources
+
+- [**Abadi718**](https://morphe.software/add-source?github=abadi718/morphe-patches)
+  - [Microsoft Teams](https://morphe-patches.software/?app=com.microsoft.teams#whats-new)
+- [**Atharvsshete**](https://morphe.software/add-source?github=atharvsshete/lumen)
+  - [Signal](https://morphe-patches.software/?app=org.thoughtcrime.securesms#whats-new)
+- [**D3vv3**](https://morphe.software/add-source?github=d3vv3/mifitness-patches)
+  - [Mi Fitness](https://morphe-patches.software/?app=com.xiaomi.wearable#whats-new)
+- [**ElectroUndead**](https://morphe.software/add-source?github=ElectroUndead/SwiftKey-GigaAM-Offline-Voice)
+  - [Microsoft SwiftKey](https://morphe-patches.software/?app=com.touchtype.swiftkey#whats-new)
+- [**Hanabi-Flex**](https://morphe.software/add-source?github=hanabi-flex/laftel-patches)
+  - [라프텔](https://morphe-patches.software/?app=laftel.net.laftel#whats-new)
+- [**Ireetul**](https://morphe.software/add-source?github=ireetul/Bare-Patches)
+  - [__universal__](https://morphe-patches.software/?app=__universal__#whats-new)
+  - [Bare Browser](https://morphe-patches.software/?app=org.barebrowser#whats-new)
+- [**KW1J**](https://morphe.software/add-source?github=KW1J/stremio-morphe-patches)
+  - [Stremio](https://morphe-patches.software/?app=com.stremio.one#whats-new)
+  - [Vimu](https://morphe-patches.software/?app=net.gtvbox.videoplayer#whats-new)
+- [**Lunar-os**](https://morphe.software/add-source?github=lunar-os/coloros17-gboard-patches)
+  - [Gboard](https://morphe-patches.software/?app=com.google.android.inputmethod.latin#whats-new)
+- [**Melo**](https://morphe.software/add-source?github=kuntal-devrat/Melo)
+  - [Instagram](https://morphe-patches.software/?app=com.instagram.android#whats-new)
+- [**OscarTV**](https://morphe.software/add-source?github=aelrased/OscarTV-Patches)
+  - [Oscar TV](https://morphe-patches.software/?app=com.drama.mp4#whats-new)
+- [**Pogman-Code**](https://morphe.software/add-source?github=pogman-code/PackPatches)
+  - [Deliveries](https://morphe-patches.software/?app=de.orrs.deliveries#whats-new)
+- [**S8M1T**](https://morphe.software/add-source?github=S8M1T/sts-morphe-patches)
+  - [Slay the Spire](https://morphe-patches.software/?app=com.humble.SlayTheSpire#whats-new)
+- [**Summitfox**](https://morphe.software/add-source?github=Summitfox/Morphe-Patches)
+  - [Paper.io 2](https://morphe-patches.software/?app=io.voodoo.paper2#whats-new)
+- [**SupSugam**](https://morphe.software/add-source?github=supSugam/edits-morphe-patches)
+  - [Edits](https://morphe-patches.software/?app=com.instagram.basel#whats-new)
 
 ### New Apps
 
@@ -497,7 +541,6 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [YouTube TV](https://morphe-patches.software/?app=com.google.android.youtube.tvunplugged#whats-new)
   - [YouTube TV](https://morphe-patches.software/?app=com.google.android.youtube.tvunplugged#whats-new)
 - [**Umo84**](https://morphe.software/add-source?github=umo84/umo84-patches)
-  - [__universal__](https://morphe-patches.software/?app=__universal__#whats-new)
   - [Telegram](https://morphe-patches.software/?app=org.telegram.messenger#whats-new)
 
 ### New Apps
