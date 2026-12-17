@@ -47,8 +47,20 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 - **Yosarso**
 
-### New App
+### New Apps
 
+- **CallMeBeyonder**
+  - [Gravl](https://morphe-patches.software/?app=com.liteup.getgains#whats-new)
+- **k4z3x0r**
+  - [Amazon Music](https://morphe-patches.software/?app=com.amazon.mp3#whats-new)
+  - [File Manager Plus](https://morphe-patches.software/?app=com.alphainventor.filemanager#whats-new)
+- **Logm1lo**
+  - [MTools](https://morphe-patches.software/?app=tk.toolkeys.mtools#whats-new)
+- **MobilKincstár**
+  - [Messenger](https://morphe-patches.software/?app=com.facebook.orca#whats-new)
+  - [Rivo Recorder](https://morphe-patches.software/?app=com.grinch.rivorecorder#whats-new)
+- **Toidicakhia**
+  - [G Navigation](https://morphe-patches.software/?app=com.gnavigation.mobile#whats-new)
 - **Wouter0100**
   - [Dawarich](https://morphe-patches.software/?app=app.dawarich.Dawarich#whats-new)
 
@@ -226,7 +238,6 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 - **Ayufa**
   - [Twitch](https://morphe-patches.software/?app=tv.twitch.android.app#whats-new)
 - **GhostKnow**
-  - [App Cloner Premium & Add-ons](https://morphe-patches.software/?app=com.applisto.appcloner.premium#whats-new)
   - [香港遠足路線](https://morphe-patches.software/?app=tsoiyatshing.hikingtrailhk#whats-new)
 - **Hxreborn**
   - [Hidden Settings](https://morphe-patches.software/?app=com.ceyhan.sets#whats-new)
@@ -414,93 +425,15 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 ### New Sources
 
-- [**GhostKnow**](https://morphe.software/add-source?github=ghostknow/morphe-patches)
-  - [App Cloner Premium & Add-ons](https://morphe-patches.software/?app=com.applisto.appcloner.premium#whats-new)
-  - [LIHKG](https://morphe-patches.software/?app=com.lihkg.app#whats-new)
-  - [myTV SUPER](https://morphe-patches.software/?app=com.tvb.mytvsuper#whats-new)
-  - [myTV SUPER (Android TV)](https://morphe-patches.software/?app=com.tvb.mytvsuper.atv#whats-new)
-  - [OpenRice 開飯喇](https://morphe-patches.software/?app=com.openrice.android#whats-new)
-  - [穿梭](https://morphe-patches.software/?app=com.fobwifi.normal#whats-new)
-  - [香港遠足路線](https://morphe-patches.software/?app=tsoiyatshing.hikingtrailhk#whats-new)
-- [**k4z3x0r**](https://morphe.software/add-source?github=k4z3x0r/kazexor-patches)
-  - [1.1.1.1 WARP](https://morphe-patches.software/?app=com.cloudflare.onedotonedotonedotone#whats-new)
-  - [Booking](https://morphe-patches.software/?app=com.booking#whats-new)
-  - [Duolingo](https://morphe-patches.software/?app=com.duolingo#whats-new)
-  - [Facebook](https://morphe-patches.software/?app=com.facebook.katana#whats-new)
-  - [Facebook Lite](https://morphe-patches.software/?app=com.facebook.lite#whats-new)
-  - [Google Maps](https://morphe-patches.software/?app=com.google.android.apps.maps#whats-new)
-  - [Google Photos](https://morphe-patches.software/?app=com.google.android.apps.photos#whats-new)
-  - [Instagram](https://morphe-patches.software/?app=com.instagram.android#whats-new)
-  - [Locket Widget](https://morphe-patches.software/?app=com.locket.Locket#whats-new)
-  - [Messenger](https://morphe-patches.software/?app=com.facebook.orca#whats-new)
-  - [Netflix](https://morphe-patches.software/?app=com.netflix.mediaclient#whats-new)
-  - [Reddit](https://morphe-patches.software/?app=com.reddit.frontpage#whats-new)
-  - [SoundCloud](https://morphe-patches.software/?app=com.soundcloud.android#whats-new)
-  - [Spotify](https://morphe-patches.software/?app=com.spotify.music#whats-new)
-  - [Threads](https://morphe-patches.software/?app=com.instagram.barcelona#whats-new)
-  - [Tinder](https://morphe-patches.software/?app=com.tinder#whats-new)
-  - [Waze](https://morphe-patches.software/?app=com.waze#whats-new)
-  - [Zalo](https://morphe-patches.software/?app=com.zing.zalo#whats-new)
 - [**Nataphonk**](https://morphe.software/add-source?github=nataphonk/jb-patches)
   - [OmeTV](https://morphe-patches.software/?app=omegle.tv#whats-new)
-- [**NoPro200**](https://morphe.software/add-source?github=NoPro200/morphe-patches)
-  - [__universal__](https://morphe-patches.software/?app=__universal__#whats-new)
-  - [AirConsole — Multiplayer games](https://morphe-patches.software/?app=com.airconsole.controller#whats-new)
-  - [Carly — OBD2 car scanner](https://morphe-patches.software/?app=com.iViNi.bmwhatLite#whats-new)
-- [**NullFieldLoop Reddit**](https://morphe.software/add-source?github=nullfieldloop/redditpatch)
-  - [Reddit](https://morphe-patches.software/?app=com.reddit.frontpage#whats-new)
 - [**nullfieldloop Rif**](https://morphe.software/add-source?github=nullfieldloop/rifpatch)
   - [rif is fun](https://morphe-patches.software/?app=com.andrewshu.android.reddit#whats-new)
-- [**Svenit**](https://morphe.software/add-source?github=svenit/duoauto-patches)
-  - [Google Maps](https://morphe-patches.software/?app=com.google.android.apps.maps#whats-new)
-  - [Waze](https://morphe-patches.software/?app=com.waze#whats-new)
-  - [WYN](https://morphe-patches.software/?app=com.wynauto.wyn#whats-new)
-- [**TabbyEgg**](https://morphe.software/add-source?github=TabbyEgg/tabby-patches)
-  - [Burger King Magyarország](https://morphe-patches.software/?app=com.expremio.burgerking#whats-new)
-  - [MySPAR Hungary](https://morphe-patches.software/?app=hu.spar.mobile#whats-new)
 
-### New Apps
+### New App
 
 - **Eggmasonvalue**
   - [Gboard](https://morphe-patches.software/?app=com.google.android.inputmethod.latin#whats-new)
-- **Hxreborn**
-  - [imo](https://morphe-patches.software/?app=com.imo.android.imoim#whats-new)
-  - [LocalSend](https://morphe-patches.software/?app=org.localsend.localsend_app#whats-new)
-- **Sjshb57**
-  - [Pixel Studio](https://morphe-patches.software/?app=com.PixelStudio#whats-new)
-- **Wagg13Patch**
-  - [Amnis](https://morphe-patches.software/?app=com.amnis#whats-new)
-  - [Auto Transfer](https://morphe-patches.software/?app=net.noople.autotransfer.lite#whats-new)
-  - [Auto Transfer: Phone To SD Card](https://morphe-patches.software/?app=com.sparkapps.autotransfer.ks#whats-new)
-  - [Background Eraser](https://morphe-patches.software/?app=com.handycloset.android.eraser#whats-new)
-  - [Background Eraser - Remove BG](https://morphe-patches.software/?app=photoeditor.cutout.backgrounderaser#whats-new)
-  - [Badoo](https://morphe-patches.software/?app=com.badoo.mobile#whats-new)
-  - [Blackmagic Camera](https://morphe-patches.software/?app=com.blackmagicdesign.android.blackmagiccam#whats-new)
-  - [Claude](https://morphe-patches.software/?app=com.anthropic.claude#whats-new)
-  - [ColorNote](https://morphe-patches.software/?app=com.socialnmobile.dictapps.notepad.color.note#whats-new)
-  - [CPU-Z](https://morphe-patches.software/?app=com.cpuid.cpu_z#whats-new)
-  - [Fake GPS Location](https://morphe-patches.software/?app=com.blogspot.newapphorizons.fakegps#whats-new)
-  - [Glassify](https://morphe-patches.software/?app=com.mahmoudzadah.glassifywidgets#whats-new)
-  - [HyperOS Downloader](https://morphe-patches.software/?app=en.hyperosdownloader#whats-new)
-  - [IGAMES+PS2](https://morphe-patches.software/?app=app.igames.ps2#whats-new)
-  - [MediaFire](https://morphe-patches.software/?app=com.mediafire.android#whats-new)
-  - [OmeTV](https://morphe-patches.software/?app=omegle.tv#whats-new)
-  - [Photo Search](https://morphe-patches.software/?app=com.bigqsys.photosearch.searchbyimage2020#whats-new)
-  - [Pixel Launcher](https://morphe-patches.software/?app=com.google.android.apps.nexuslauncher#whats-new)
-  - [Plants vs. Zombies FREE](https://morphe-patches.software/?app=com.ea.game.pvzfree_row#whats-new)
-  - [Preview for Instagram Feed](https://morphe-patches.software/?app=io.onelightapps.inpreview#whats-new)
-  - [PRIVARY Secure Photo Vault](https://morphe-patches.software/?app=com.fourchars.privary#whats-new)
-  - [Rastreador Correios (Rastreio Black)](https://morphe-patches.software/?app=com.devplank.rastreiocorreios#whats-new)
-  - [Rastreio Correios (Lardev)](https://morphe-patches.software/?app=br.com.lardev.android.rastreiocorreios#whats-new)
-  - [Snaptube](https://morphe-patches.software/?app=com.snaptube.premium#whats-new)
-  - [Sticker.ly](https://morphe-patches.software/?app=com.snowcorp.stickerly.android#whats-new)
-  - [StickerMaker - WASticker](https://morphe-patches.software/?app=customstickermaker.whatsappstickers.personalstickersforwhatsapp#whats-new)
-  - [TDM](https://morphe-patches.software/?app=com.tdm.manager#whats-new)
-  - [Torrent Stream](https://morphe-patches.software/?app=com.inceptionapps.torrentstream#whats-new)
-  - [Video Downloader](https://morphe-patches.software/?app=video.downloader.videodownloader#whats-new)
-  - [Xiaomi Notes](https://morphe-patches.software/?app=com.miui.notes#whats-new)
-  - [Yoosee](https://morphe-patches.software/?app=com.yoosee#whats-new)
-  - [ZArchiver](https://morphe-patches.software/?app=ru.zdevs.zarchiver#whats-new)
 
 ## December 9, 2026
 
