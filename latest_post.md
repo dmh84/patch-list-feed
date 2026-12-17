@@ -49,9 +49,12 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Locket Widget](https://morphe-patches.software/?app=com.locket.Locket#whats-new)
 - **Brokenn**
   - [HiTV](https://morphe-patches.software/?app=com.captha.didymoi#whats-new)
+- **GinDoki19**
+  - [LivXow](https://morphe-patches.software/?app=com.livxow.tv#whats-new)
 - **HaiGH-Space**
   - [Chess Patterns](https://morphe-patches.software/?app=com.chesspatterns.app#whats-new)
   - [Chill Wallpaper](https://morphe-patches.software/?app=com.chilllive.chillwallpaperproject#whats-new)
+  - [Expressive Island](https://morphe-patches.software/?app=app.expressiveisland#whats-new)
 - **Ineednotitle**
   - Quackify (Spotify package)
 - **Leoo0x1**
@@ -64,6 +67,10 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - X
 - **Nibih**
   - [MovingLife](https://morphe-patches.software/?app=com.moving.movinglife#whats-new)
+- **Parideboy**
+  - [OBDeleven](https://morphe-patches.software/?app=com.voltasit.obdeleven#whats-new)
+- **PerfLite MovieLab**
+  - [MovieLab TV](https://morphe-patches.software/?app=com.movielab.tv#whats-new)
 
 ## December 15, 2026
 
