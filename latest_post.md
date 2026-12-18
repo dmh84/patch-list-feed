@@ -45,10 +45,15 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 ### New Apps
 
+- **Darkfakinaway69**
+  - Quackify (Spotify package)
 - **Hxreborn**
   - [DSeek](https://morphe-patches.software/?app=com.deepseek.chat.nov#whats-new)
 - **Jigar**
+  - [Carrom Pool](https://morphe-patches.software/?app=com.miniclip.carrom#whats-new)
   - [Chess](https://morphe-patches.software/?app=com.chess#whats-new)
+- **Madushas**
+  - [MyDialog](https://morphe-patches.software/?app=test.omobio.dialogsc#whats-new)
 
 ## December 17, 2026
 
@@ -60,6 +65,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [1DM](https://morphe-patches.software/?app=idm.internet.download.manager#whats-new)
   - [__universal__](https://morphe-patches.software/?app=__universal__#whats-new)
   - [ADM](https://morphe-patches.software/?app=com.dv.adm#whats-new)
+  - [Carrom Pool](https://morphe-patches.software/?app=com.miniclip.carrom#whats-new)
   - [ChatGPT](https://morphe-patches.software/?app=com.openai.chatgpt#whats-new)
   - [Chess](https://morphe-patches.software/?app=com.chess#whats-new)
   - [Cricbuzz](https://morphe-patches.software/?app=com.cricbuzz.android#whats-new)
@@ -408,21 +414,11 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 ### New Sources
 
-- [**C0ldF**](https://morphe.software/add-source?github=C0ldF/ColfF_patches)
-  - [INFRANOTE](https://morphe-patches.software/?app=com.infranote#whats-new)
-  - [Sticker.ly](https://morphe-patches.software/?app=com.snowcorp.stickerly.android#whats-new)
 - [**Enigma**](https://morphe.software/add-source?github=Deeven-Seru/enigma)
   - [Gboard](https://morphe-patches.software/?app=com.google.android.inputmethod.latin#whats-new)
 - [**Kasimeka**](https://morphe.software/add-source?github=kasimeka/morphe-patches)
   - [Busuu](https://morphe-patches.software/?app=com.busuu.android.enc#whats-new)
   - [Google Photos](https://morphe-patches.software/?app=com.google.android.apps.photos#whats-new)
-- [**Kaveet**](https://morphe.software/add-source?github=kaveet/morphe-patches)
-  - [Ring](https://morphe-patches.software/?app=com.ringapp#whats-new)
-- [**Leoo0x1**](https://morphe.software/add-source?github=Leoo0x1/morphe-patches)
-  - [__universal__](https://morphe-patches.software/?app=__universal__#whats-new)
-  - [Discord](https://morphe-patches.software/?app=com.discord#whats-new)
-  - [Pixel Camera](https://morphe-patches.software/?app=com.google.android.GoogleCamera#whats-new)
-  - [X (Twitter)](https://morphe-patches.software/?app=com.twitter.android#whats-new)
 - [**Penguin Gboard**](https://morphe.software/add-source?github=pengusto/penguin-gboard)
   - [Gboard](https://morphe-patches.software/?app=com.google.android.inputmethod.latin#whats-new)
 
@@ -434,25 +430,12 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Stamina Triathlon Training](https://morphe-patches.software/?app=com.shuowang.stamina#whats-new)
 - **GhostKnow**
   - [OpenRice 開飯喇](https://morphe-patches.software/?app=com.openrice.android#whats-new)
-- **HaiGH-Space**
-  - [Niagara Launcher](https://morphe-patches.software/?app=bitpit.launcher#whats-new)
-- **Hxreborn**
-  - [AT Theme Studio](https://morphe-patches.software/?app=com.at.studio#whats-new)
-- **Jaydenluuuu-Sys**
-  - [Gboard](https://morphe-patches.software/?app=com.google.android.inputmethod.latin#whats-new)
-- **Kabukabu-A11y**
-  - [Gboard](https://morphe-patches.software/?app=com.google.android.inputmethod.latin#whats-new)
 - **Rimixyz**
   - [Action Notch](https://morphe-patches.software/?app=com.androxus.touchthenotch#whats-new)
   - [Sleep Cycle](https://morphe-patches.software/?app=com.northcube.sleepcycle#whats-new)
-  - [The Catapult 2](https://morphe-patches.software/?app=com.byv.TheCatapult2#whats-new)
   - [TheNotch](https://morphe-patches.software/?app=com.dattatech.thenotch#whats-new)
-- **Smtgpm**
-  - [Le Monde](https://morphe-patches.software/?app=com.lemonde.androidapp#whats-new)
-  - [WeatherPro](https://morphe-patches.software/?app=com.mg.android#whats-new)
 - **Toidicakhia**
   - [W3Schools](https://morphe-patches.software/?app=com.w3schools.app.prod#whats-new)
-  - [WiFi Master](https://morphe-patches.software/?app=com.halo.wifikey.wifilocating#whats-new)
 - **XBadFellaX**
   - [Wispr Flow](https://morphe-patches.software/?app=com.wispr.flowapp#whats-new)
 
