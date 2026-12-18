@@ -51,6 +51,8 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 - **CallMeBeyonder**
   - [Gravl](https://morphe-patches.software/?app=com.liteup.getgains#whats-new)
+- **Hxreborn**
+  - [Shreddit](https://morphe-patches.software/?app=com.palmtronix.shreddit.v1#whats-new)
 - **k4z3x0r**
   - [Amazon Music](https://morphe-patches.software/?app=com.amazon.mp3#whats-new)
   - [File Manager Plus](https://morphe-patches.software/?app=com.alphainventor.filemanager#whats-new)
