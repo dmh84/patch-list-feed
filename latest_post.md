@@ -59,6 +59,8 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Gboard](https://morphe-patches.software/?app=com.google.android.inputmethod.latin#whats-new)
 - **Ayanrajpoot10**
   - [CREX - Just Cricket](https://morphe-patches.software/?app=in.cricketexchange.app.cricketexchange#whats-new)
+- **FilmCraft**
+  - Quackify (Spotify package)
 - **GhostKnow**
   - [Fly Fish](https://morphe-patches.software/?app=com.vm.shadowsocks.sockhome#whats-new)
   - [Rummikub](https://morphe-patches.software/?app=com.rummikubfree#whats-new)
