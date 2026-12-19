@@ -47,6 +47,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 - [**AbShaheen184 Media**](https://morphe.software/add-source?github=AbShaheen184/Media-Patches)
   - [CinemaHQ](https://morphe-patches.software/?app=com.app.mlounge#whats-new)
+  - [Monet](https://morphe-patches.software/?app=com.klevico.monet#whats-new)
   - [MovieBox](https://morphe-patches.software/?app=com.community.oneroom#whats-new)
   - [MovieBox TV](https://morphe-patches.software/?app=com.community.mbox.tv#whats-new)
 - [**Aquaxs1**](https://morphe.software/add-source?github=aquaxs1/Larptok)
