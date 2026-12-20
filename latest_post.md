@@ -41,6 +41,29 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 ---
 
+## December 20, 2026
+
+### New Sources
+
+- [**Ezorith**](https://morphe.software/add-source?github=Ezorith/ezorith-patches)
+  - [Microsoft Bing](https://morphe-patches.software/?app=com.microsoft.bing#whats-new)
+- [**NQL**](https://morphe.software/add-source?github=nguoiquanli/nql-patches)
+  - [__universal__](https://morphe-patches.software/?app=__universal__#whats-new)
+  - [Facebook](https://morphe-patches.software/?app=com.facebook.katana#whats-new)
+  - [SoundCloud](https://morphe-patches.software/?app=com.soundcloud.android#whats-new)
+  - [Tuya Smart](https://morphe-patches.software/?app=com.tuya.smart#whats-new)
+- [**Stimfree**](https://morphe.software/add-source?github=stimfree/fastic-patches)
+  - [Fastic](https://morphe-patches.software/?app=de.fastic.app#whats-new)
+- [**Tsshrwbl**](https://morphe.software/add-source?github=tshrwbl/morphe-detox-patches)
+  - [__universal__](https://morphe-patches.software/?app=__universal__#whats-new)
+
+### New Apps
+
+- **Ayanrajpoot10**
+  - [Dr. Wolf](https://morphe-patches.software/?app=com.chess.chesscoach#whats-new)
+- **byehi98**
+  - [Magic Tiles 3](https://morphe-patches.software/?app=com.youmusic.magictiles#whats-new)
+
 ## December 19, 2026
 
 ### New Source
@@ -59,7 +82,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Gboard](https://morphe-patches.software/?app=com.google.android.inputmethod.latin#whats-new)
 - **Ayanrajpoot10**
   - [CREX - Just Cricket](https://morphe-patches.software/?app=in.cricketexchange.app.cricketexchange#whats-new)
-- **FilmCraft**
+- **Craft**
   - Quackify (Spotify package)
 - **GhostKnow**
   - [Fly Fish](https://morphe-patches.software/?app=com.vm.shadowsocks.sockhome#whats-new)
@@ -69,11 +92,13 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 - **GinDoki19**
   - [AK47 Sports](https://morphe-patches.software/?app=app.aksports.live#whats-new)
   - [CricPK TV](https://morphe-patches.software/?app=com.pro.cricpk#whats-new)
+  - [FalconCast](https://morphe-patches.software/?app=com.falconnew.live#whats-new)
+  - [TFLIX](https://morphe-patches.software/?app=com.tflix.rebuilt#whats-new)
 - **HagiaHaya**
   - [Hero of Aethric](https://morphe-patches.software/?app=com.avalon.rpg#whats-new)
   - [Pixel Art](https://morphe-patches.software/?app=com.europosit.pixelcoloring#whats-new)
-- **Henry10100**
-  - [員工資料查詢](https://morphe-patches.software/?app=com.xerox.mobility.employee#whats-new)
+- **Ireetul**
+  - [QuickDic](https://morphe-patches.software/?app=de.reimardoeffinger.quickdic#whats-new)
 - **Smtgpm**
   - [Balatro (AN1 build)](https://morphe-patches.software/?app=com.playstack.balatro.android#whats-new)
 - **Toidicakhia**
@@ -122,13 +147,6 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Twitch](https://morphe-patches.software/?app=tv.twitch.android.app#whats-new)
 - [**Deltaxsingh**](https://morphe.software/add-source?github=deltaxsingh/Voice-Patches)
   - [Google Voice](https://morphe-patches.software/?app=com.google.android.apps.googlevoice#whats-new)
-- [**Henry10100**](https://morphe.software/add-source?github=henry10100/Fujifilm-app)
-  - [Xerox Service](https://morphe-patches.software/?app=com.xerox.service#whats-new)
-  - [台灣富士軟片資訊](https://morphe-patches.software/?app=com.xerox.mobility.portal#whats-new)
-  - [台灣富士軟片資訊保養卡](https://morphe-patches.software/?app=com.fujifilm.machineCard#whats-new)
-  - [員工資料查詢](https://morphe-patches.software/?app=com.xerox.mobility.employee#whats-new)
-- [**iSoFe**](https://morphe.software/add-source?github=iSoFe/cinemana-morphe-patches)
-  - [Cinemana](https://morphe-patches.software/?app=com.shabakaty.cinemana#whats-new)
 - [**JEF1056**](https://morphe.software/add-source?github=JEF1056/parsec-patches)
   - [Parsec](https://morphe-patches.software/?app=tv.parsec.client#whats-new)
 - [**MichalZembron**](https://morphe.software/add-source?github=michalzembron/michal-morphe-patches)
@@ -344,6 +362,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 - [**Ireetul**](https://morphe.software/add-source?github=ireetul/Bare-Patches)
   - [__universal__](https://morphe-patches.software/?app=__universal__#whats-new)
   - [Bare Browser](https://morphe-patches.software/?app=org.barebrowser#whats-new)
+  - [QuickDic](https://morphe-patches.software/?app=de.reimardoeffinger.quickdic#whats-new)
 - [**KW1J**](https://morphe.software/add-source?github=KW1J/stremio-morphe-patches)
   - [Stremio](https://morphe-patches.software/?app=com.stremio.one#whats-new)
   - [Vimu](https://morphe-patches.software/?app=net.gtvbox.videoplayer#whats-new)
