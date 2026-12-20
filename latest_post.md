@@ -45,6 +45,10 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 ### New Sources
 
+- [**Awesome-Vaibhav**](https://morphe.software/add-source?github=awesome-vaibhav-07/Crunchyroll-Evolved)
+  - [Crunchyroll](https://morphe-patches.software/?app=com.crunchyroll.crunchyroid#whats-new)
+- [**Bliola**](https://morphe.software/add-source?github=rlauuzo/bliola-patches)
+  - [Discord](https://morphe-patches.software/?app=com.discord#whats-new)
 - [**Ezorith**](https://morphe.software/add-source?github=Ezorith/ezorith-patches)
   - [Microsoft Bing](https://morphe-patches.software/?app=com.microsoft.bing#whats-new)
 - [**NQL**](https://morphe.software/add-source?github=nguoiquanli/nql-patches)
@@ -63,6 +67,27 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Dr. Wolf](https://morphe-patches.software/?app=com.chess.chesscoach#whats-new)
 - **byehi98**
   - [Magic Tiles 3](https://morphe-patches.software/?app=com.youmusic.magictiles#whats-new)
+- **GhostKnow**
+  - [atvTools](https://morphe-patches.software/?app=dev.vodik7.atvtools#whats-new)
+  - [Kai VPN](https://morphe-patches.software/?app=com.virtupn.kai#whats-new)
+  - [Lj Video Downloader](https://morphe-patches.software/?app=com.leavjenn.m3u8downloader#whats-new)
+- **Heval**
+  - [Lemur Browser](https://morphe-patches.software/?app=com.lemurbrowser.exts#whats-new)
+- **Hxreborn**
+  - [DataLake 3.0](https://morphe-patches.software/?app=com.digitalindiacorporation.datalake#whats-new)
+  - [RPG Companion App](https://morphe-patches.software/?app=com.blastervla.rpgcompanion.rpg_companion_app#whats-new)
+  - [Simkl Lists](https://morphe-patches.software/?app=com.simkl.lists#whats-new)
+- **Jigar**
+  - [TizenTube Cobalt](https://morphe-patches.software/?app=io.gh.reisxd.tizentube.cobalt#whats-new)
+- **Parideboy**
+  - [Qustodio](https://morphe-patches.software/?app=com.qustodio.family.parental.control.app.screentime#whats-new)
+- **RikoDEV**
+  - [Onet](https://morphe-patches.software/?app=pl.onet.poczta#whats-new)
+  - [WP Poczta](https://morphe-patches.software/?app=pl.wp.wppoczta#whats-new)
+- **Toidicakhia**
+  - [Shopee](https://morphe-patches.software/?app=com.shopee.vn#whats-new)
+- **WunderWungiel**
+  - [eduVULCAN](https://morphe-patches.software/?app=pl.edu.vulcan.hebe.ce#whats-new)
 
 ## December 19, 2026
 
@@ -147,6 +172,8 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Twitch](https://morphe-patches.software/?app=tv.twitch.android.app#whats-new)
 - [**Deltaxsingh**](https://morphe.software/add-source?github=deltaxsingh/Voice-Patches)
   - [Google Voice](https://morphe-patches.software/?app=com.google.android.apps.googlevoice#whats-new)
+- [**ElectroUndead Gboard**](https://morphe.software/add-source?github=ElectroUndead/GboardSamsung-GigaAM-Patches)
+  - [Gboard](https://morphe-patches.software/?app=com.google.android.inputmethod.latin#whats-new)
 - [**JEF1056**](https://morphe.software/add-source?github=JEF1056/parsec-patches)
   - [Parsec](https://morphe-patches.software/?app=tv.parsec.client#whats-new)
 - [**MichalZembron**](https://morphe.software/add-source?github=michalzembron/michal-morphe-patches)
@@ -298,6 +325,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [MX Player Pro](https://morphe-patches.software/?app=com.mxtech.videoplayer.pro#whats-new)
   - [Splitwise](https://morphe-patches.software/?app=com.Splitwise.SplitwiseMobile#whats-new)
   - [Tasker](https://morphe-patches.software/?app=net.dinglisch.android.taskerm#whats-new)
+  - [TizenTube Cobalt](https://morphe-patches.software/?app=io.gh.reisxd.tizentube.cobalt#whats-new)
   - [TrackChecker](https://morphe-patches.software/?app=com.metalsoft.trackchecker_mobile#whats-new)
   - [Truecaller](https://morphe-patches.software/?app=com.truecaller#whats-new)
   - [Voidcaller](https://morphe-patches.software/?app=com.voidware.voidcaller#whats-new)
@@ -308,6 +336,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 - [**Widgetify**](https://morphe.software/add-source?github=prat89/Widgetify-Patches)
   - [Widgetify](https://morphe-patches.software/?app=com.binarysmith.webclipwidget.ad#whats-new)
 - [**WunderWungiel**](https://morphe.software/add-source?github=WunderWungiel/morphe-patches)
+  - [eduVULCAN](https://morphe-patches.software/?app=pl.edu.vulcan.hebe.ce#whats-new)
   - [Habit Tracker - Flame](https://morphe-patches.software/?app=com.aura.streaktracker#whats-new)
   - [SAFE Intercom](https://morphe-patches.software/?app=pl.safe.intercom#whats-new)
   - [StepsApp](https://morphe-patches.software/?app=com.stepsappgmbh.stepsapp#whats-new)
