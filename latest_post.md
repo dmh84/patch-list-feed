@@ -41,6 +41,31 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 ---
 
+## December 21, 2026
+
+### New Apps
+
+- **HaiGH-Space**
+  - [Overdrop - Weather & Widgets](https://morphe-patches.software/?app=widget.dd.com.overdrop.free#whats-new)
+- **Madushas**
+  - [Bing / Copilot](https://morphe-patches.software/?app=com.microsoft.bing#whats-new)
+  - [DeepSeek](https://morphe-patches.software/?app=com.deepseek.chat#whats-new)
+  - [Grok](https://morphe-patches.software/?app=ai.x.grok#whats-new)
+  - [Grok Build](https://morphe-patches.software/?app=ai.x.grok.build#whats-new)
+  - [Kimi](https://morphe-patches.software/?app=com.moonshot.kimichat#whats-new)
+  - [Liner](https://morphe-patches.software/?app=com.getliner.liner#whats-new)
+  - [Microsoft Copilot](https://morphe-patches.software/?app=com.microsoft.office.officehubrow#whats-new)
+  - [MiniMax](https://morphe-patches.software/?app=com.minimax.ai#whats-new)
+  - [Pixel Studio](https://morphe-patches.software/?app=com.google.android.apps.pixel.creativeassistant#whats-new)
+  - [Sider](https://morphe-patches.software/?app=ai.sider.ChatGPT.android#whats-new)
+  - [VPN by Google](https://morphe-patches.software/?app=com.google.android.apps.privacy.wildlife#whats-new)
+- **ShreeyansB**
+  - [Aerium](https://morphe-patches.software/?app=com.aeriumbrowser.android#whats-new)
+- **Toidicakhia**
+  - [TDTU Student](https://morphe-patches.software/?app=tdtu.edu.vn.apptdtsinhvien#whats-new)
+- **Twitchster**
+  - [PurpleTV](https://morphe-patches.software/?app=tv.orange#whats-new)
+
 ## December 20, 2026
 
 ### New Sources
@@ -58,13 +83,6 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [NewX](https://morphe-patches.software/?app=com.twitter.android#whats-new)
 - [**Imursatyam**](https://morphe.software/add-source?github=imursatyam/firetv-youtube-patches)
   - [YouTube for Fire TV](https://morphe-patches.software/?app=com.amazon.firetv.youtube#whats-new)
-- [**Johanporret**](https://morphe.software/add-source?github=johanporret/waze-gta6)
-  - [Waze](https://morphe-patches.software/?app=com.waze#whats-new)
-- [**NQL**](https://morphe.software/add-source?github=nguoiquanli/nql-patches)
-  - [__universal__](https://morphe-patches.software/?app=__universal__#whats-new)
-  - [Facebook](https://morphe-patches.software/?app=com.facebook.katana#whats-new)
-  - [SoundCloud](https://morphe-patches.software/?app=com.soundcloud.android#whats-new)
-  - [Tuya Smart](https://morphe-patches.software/?app=com.tuya.smart#whats-new)
 - [**PerfLite RuStore**](https://morphe.software/add-source?github=PerfLite/morphe-patches-RuStore)
   - [RuStore](https://morphe-patches.software/?app=ru.vk.store#whats-new)
 - [**Stimfree**](https://morphe.software/add-source?github=stimfree/fastic-patches)
@@ -329,8 +347,6 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 - **Jigar**
   - [Chess](https://morphe-patches.software/?app=com.chess#whats-new)
   - [Voidcaller](https://morphe-patches.software/?app=com.voidware.voidcaller#whats-new)
-- **Madushas**
-  - [MyDialog](https://morphe-patches.software/?app=test.omobio.dialogsc#whats-new)
 - **RicHomeless Dialer**
   - [Phone by Google](https://morphe-patches.software/?app=com.google.android.dialer#whats-new)
 
