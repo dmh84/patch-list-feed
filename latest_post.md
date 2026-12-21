@@ -63,6 +63,8 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 ### New Apps
 
+- **10kx**
+  - Discord
 - **Ayanrajpoot10**
   - [Dr. Wolf](https://morphe-patches.software/?app=com.chess.chesscoach#whats-new)
 - **byehi98**
@@ -72,6 +74,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Kai VPN](https://morphe-patches.software/?app=com.virtupn.kai#whats-new)
   - [Lj Video Downloader](https://morphe-patches.software/?app=com.leavjenn.m3u8downloader#whats-new)
 - **Heval**
+  - [Felicity](https://morphe-patches.software/?app=app.simple.felicity#whats-new)
   - [Lemur Browser](https://morphe-patches.software/?app=com.lemurbrowser.exts#whats-new)
 - **Hxreborn**
   - [DataLake 3.0](https://morphe-patches.software/?app=com.digitalindiacorporation.datalake#whats-new)
@@ -559,3 +562,30 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Tovo](https://morphe-patches.software/?app=com.worldexia.convoy#whats-new)
 - **Toidicakhia**
   - [Claude](https://morphe-patches.software/?app=com.anthropic.claude#whats-new)
+
+## December 13, 2026
+
+### New Sources
+
+- [**Dangleh**](https://morphe.software/add-source?github=dangleh/chotot-patches)
+  - [Cho Tot](https://morphe-patches.software/?app=com.chotot.vn#whats-new)
+- [**Hayul**](https://morphe.software/add-source?github=huni-ee/hayul-patches)
+  - [Termux](https://morphe-patches.software/?app=com.termux#whats-new)
+- [**Hayul Reddit**](https://morphe.software/add-source?github=pholcroft/reddit-reader-morphe-source)
+  - [Reddit](https://morphe-patches.software/?app=com.reddit.frontpage#whats-new)
+- **MeridianFresco**
+- [**TylerPauley**](https://morphe.software/add-source?github=TylerPauley/patches)
+  - [Paprika 4](https://morphe-patches.software/?app=com.hindsightlabs.paprika.android.v3#whats-new)
+  - [Untappd](https://morphe-patches.software/?app=com.untappdllc.app#whats-new)
+
+### New Apps
+
+- **Android TV**
+  - tv.accedo.mitele_xdk
+  - [YouTube TV](https://morphe-patches.software/?app=com.google.android.youtube.tvunplugged#whats-new)
+- **Frednickler**
+  - [Stab Premium](https://morphe-patches.software/?app=com.maz.combo3891#whats-new)
+- **Hushfacebook**
+  - [Facebook Lite](https://morphe-patches.software/?app=com.facebook.lite#whats-new)
+- **PatchLab**
+  - [YouTube for Android TV](https://morphe-patches.software/?app=com.google.android.youtube.tv#whats-new)
