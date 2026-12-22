@@ -43,9 +43,23 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 ## December 21, 2026
 
+### New Sources
+
+- [**0xc1c4da**](https://morphe.software/add-source?github=0xc1c4da/private-sofabaton-app)
+  - [SofaBaton](https://morphe-patches.software/?app=www.romateck.com.u1#whats-new)
+- [**Blabbleu**](https://morphe.software/add-source?github=Blabbleu/blockout-morphe-patches)
+  - [Block Out! - Color Sort Puzzle](https://morphe-patches.software/?app=com.grandgames.catblockjam#whats-new)
+- [**Smacur**](https://morphe.software/add-source?github=smacur/Barepatch)
+  - [__universal__](https://morphe-patches.software/?app=__universal__#whats-new)
+  - [Bare Browser](https://morphe-patches.software/?app=org.barebrowser#whats-new)
+- [**Tdortman**](https://morphe.software/add-source?github=tdortman/morphe-patches)
+  - [Twitter](https://morphe-patches.software/?app=com.twitter.android#whats-new)
+
 ### New Apps
 
 - **HaiGH-Space**
+  - [Mealbird](https://morphe-patches.software/?app=app.mealbird#whats-new)
+  - [Muviz Edge](https://morphe-patches.software/?app=com.sparkine.muvizedge#whats-new)
   - [NodeMotion](https://morphe-patches.software/?app=com.shallwaystudio.nodemotion#whats-new)
   - [Overdrop - Weather & Widgets](https://morphe-patches.software/?app=widget.dd.com.overdrop.free#whats-new)
 - **Hyzor**
