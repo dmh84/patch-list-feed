@@ -83,6 +83,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Tiimo](https://morphe-patches.software/?app=com.tiimo.androidappreactnative#whats-new)
 - **Hxreborn**
   - [Dokuen Japanese Reader](https://morphe-patches.software/?app=io.github.dokuendev.dokuenreader#whats-new)
+  - [Extreme Car Driving Simulator](https://morphe-patches.software/?app=com.aim.racing#whats-new)
   - [FPS Monitor - FPS Meter](https://morphe-patches.software/?app=yugi.oh.fps_overlay#whats-new)
   - [Ink Craft](https://morphe-patches.software/?app=com.intellectx.platen#whats-new)
   - [Motu](https://morphe-patches.software/?app=com.rabpaulo.motu#whats-new)
