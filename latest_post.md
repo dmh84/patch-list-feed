@@ -43,11 +43,34 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 ## December 23, 2026
 
-### New Source
+### New Sources
 
 - [**Binolus**](https://morphe.software/add-source?github=binolus/bino-morphe-patch)
   - [Badminton 27](https://morphe-patches.software/?app=com.projecthibiya.badminton#whats-new)
+  - [Lose Weight App for Men](https://morphe-patches.software/?app=menloseweight.loseweightappformen.weightlossformen#whats-new)
   - [Yoga for Weight Loss](https://morphe-patches.software/?app=yogaworkout.dailyyoga.go.weightloss.loseweight#whats-new)
+- [**Rahmanjimmy504**](https://morphe.software/add-source?github=rahmanjimmy504-code/Vector-Morphe-Patches)
+  - [Vector Free](https://morphe-patches.software/?app=com.nekki.vector#whats-new)
+- [**VoidPanther0**](https://morphe.software/add-source?github=VoidPanther0/Morphe-Patches)
+  - [eSewa](https://morphe-patches.software/?app=com.f1soft.esewa#whats-new)
+  - [Hamro Patro](https://morphe-patches.software/?app=com.hamropatro#whats-new)
+  - [Khalti](https://morphe-patches.software/?app=com.khalti#whats-new)
+  - [Nagarik App](https://morphe-patches.software/?app=com.yajtech.nagarikapp#whats-new)
+
+### New Apps
+
+- **CallMeBeyonder**
+  - [Hybrid Calisthenics](https://morphe-patches.software/?app=com.hybridcalisthenics.app#whats-new)
+  - [Lyfta](https://morphe-patches.software/?app=com.lyfta#whats-new)
+- **ggYasin**
+  - [BimiBoo Mysteries](https://morphe-patches.software/?app=com.bimiboo.mysteries#whats-new)
+  - [BimiBoo Play and Learn](https://morphe-patches.software/?app=com.bimiboo.playandlearn#whats-new)
+  - [BimiBoo Puzzles](https://morphe-patches.software/?app=com.bimiboo.puzzles#whats-new)
+- **Mattiasploesch**
+  - [CITIES](https://morphe-patches.software/?app=com.citiesapps.cities#whats-new)
+  - [CUSTOMANIMATOR](https://morphe-patches.software/?app=com.arslan.customanimator#whats-new)
+- **NotknownnA**
+  - [Android File Viewer](https://morphe-patches.software/?app=com.sharpened.androidfileviewer#whats-new)
 
 ## December 22, 2026
 
@@ -122,6 +145,8 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 - [**MannyMor112**](https://morphe.software/add-source?github=MannyMor112/geniusboard)
   - [Gboard](https://morphe-patches.software/?app=com.google.android.inputmethod.latin#whats-new)
 - [**Mattiasploesch**](https://morphe.software/add-source?github=mattiasploesch-cpu/mattis-patches)
+  - [CITIES](https://morphe-patches.software/?app=com.citiesapps.cities#whats-new)
+  - [CUSTOMANIMATOR](https://morphe-patches.software/?app=com.arslan.customanimator#whats-new)
   - [MINESWEEPER](https://morphe-patches.software/?app=Draziw.Button.Mines#whats-new)
   - [Netflixed](https://morphe-patches.software/?app=at.libmatti.netflixed#whats-new)
   - [TINYAPPS](https://morphe-patches.software/?app=com.ragingtools.airapps#whats-new)
@@ -182,6 +207,8 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Hindu Calendar](https://morphe-patches.software/?app=com.alokmandavgane.hinducalendar#whats-new)
 - **Franticg33k patches**
   - [Daraz](https://morphe-patches.software/?app=com.daraz.android#whats-new)
+- **GinDoki19**
+  - [Daylio](https://morphe-patches.software/?app=net.daylio#whats-new)
 - **HaiGH-Space**
   - [Money Lover](https://morphe-patches.software/?app=com.bookmark.money#whats-new)
   - [Payback 3](https://morphe-patches.software/?app=net.apex_designs.pb3#whats-new)
@@ -412,6 +439,11 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Rummikub](https://morphe-patches.software/?app=com.rummikubfree#whats-new)
   - [Ultrasurf VPN](https://morphe-patches.software/?app=us.ultrasurf.mobile.ultrasurf#whats-new)
   - [VPN Cat Master](https://morphe-patches.software/?app=com.vpncat.master.safesecure#whats-new)
+- **GinDoki19**
+  - [AK47 Sports](https://morphe-patches.software/?app=app.aksports.live#whats-new)
+  - [CricPK TV](https://morphe-patches.software/?app=com.pro.cricpk#whats-new)
+  - [FalconCast](https://morphe-patches.software/?app=com.falconnew.live#whats-new)
+  - [TFLIX](https://morphe-patches.software/?app=com.tflix.rebuilt#whats-new)
 - **HagiaHaya**
   - [Hero of Aethric](https://morphe-patches.software/?app=com.avalon.rpg#whats-new)
   - [Pixel Art](https://morphe-patches.software/?app=com.europosit.pixelcoloring#whats-new)
