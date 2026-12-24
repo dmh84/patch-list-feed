@@ -71,6 +71,8 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [CUSTOMANIMATOR](https://morphe-patches.software/?app=com.arslan.customanimator#whats-new)
 - **NotknownnA**
   - [Android File Viewer](https://morphe-patches.software/?app=com.sharpened.androidfileviewer#whats-new)
+- **Slyakot**
+  - [Codewords](https://morphe-patches.software/?app=net.lrstudios.codewords#whats-new)
 
 ## December 22, 2026
 
