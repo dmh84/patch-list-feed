@@ -46,23 +46,44 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 ### New Sources
 
 - **Aaron**
+- [**Darkfakinaway69 Files**](https://morphe.software/add-source?github=darkfakinaway69/files-by-google-for-byd-destroyer)
+  - [Files by Google](https://morphe-patches.software/?app=com.google.android.apps.nbu.files#whats-new)
+- [**Duy-D3v**](https://morphe.software/add-source?github=Duy-D3v/DuyD3v-Patches)
+  - [Key Mapper](https://morphe-patches.software/?app=io.github.sds100.keymapper#whats-new)
+  - [Smart Life](https://morphe-patches.software/?app=com.tuya.smartlife#whats-new)
+- [**FISHYau**](https://morphe.software/add-source?github=FISHYau/fishyau-morphe-patches)
+  - [Plex](https://morphe-patches.software/?app=com.plexapp.android#whats-new)
+  - [Server Auditor](https://morphe-patches.software/?app=com.server.auditor.ssh.client#whats-new)
+  - [Spotify TV](https://morphe-patches.software/?app=com.spotify.tv.android#whats-new)
+- [**Happymanv**](https://morphe.software/add-source?github=happymanv-1/samsung-music-custom-patches)
+  - [Samsung Music](https://morphe-patches.software/?app=com.sec.android.app.music#whats-new)
+- [**HTTPS1121**](https://morphe.software/add-source?github=HTTPS1121/morphe-me-patches)
+  - [Me](https://morphe-patches.software/?app=com.nfo.me.android#whats-new)
 - [**KNection**](https://morphe.software/add-source?github=KNection/k-nection-patches)
   - [Yahoo Mail](https://morphe-patches.software/?app=com.yahoo.mobile.client.android.mail#whats-new)
 - [**Koonplo**](https://morphe.software/add-source?github=koonplo/dimen)
   - [シノネク](https://morphe-patches.software/?app=jp.hpgames.Nexus#whats-new)
 - [**NaxonM**](https://morphe.software/add-source?github=NaxonM/morphe-jumpjump-patches)
   - [JumpJump VPN](https://morphe-patches.software/?app=app.jumpjumpvpn.jumpjumpvpn#whats-new)
+- [**Rahmanjimmy504 BitLife**](https://morphe.software/add-source?github=rahmanjimmy504-code/BitLife-Morphe-Patches)
+  - [BitLife - Life Simulator](https://morphe-patches.software/?app=com.candywriter.bitlife#whats-new)
 - [**Sevoni VK-Zen**](https://morphe.software/add-source?github=Sevoni/vk-zen-10)
   - [VKontakte](https://morphe-patches.software/?app=com.vkontakte.android#whats-new)
 - [**Skyler-xiao**](https://morphe.software/add-source?github=Skyler-xiao/braveink-patches)
   - [Brave](https://morphe-patches.software/?app=com.brave.browser#whats-new)
+- [**Victorshx**](https://morphe.software/add-source?github=victorshx/pure-patches)
+  - [Pure](https://morphe-patches.software/?app=com.getpure.pure#whats-new)
 
 ### New Apps
 
+- **Btraas**
+  - [Torque Pro](https://morphe-patches.software/?app=org.prowl.torque#whats-new)
 - **CallMeBeyonder**
   - [Health Tick](https://morphe-patches.software/?app=in.yoboshu.yoboshu#whats-new)
 - **Fynnaly**
   - [Al-Quran Indonesia](https://morphe-patches.software/?app=com.andi.alquran.id#whats-new)
+- **Gogamid**
+  - [Speexx](https://morphe-patches.software/?app=com.speexx.speexxapp#whats-new)
 - **HaiGH-Space**
   - [KLWP Live Wallpaper Maker](https://morphe-patches.software/?app=org.kustom.wallpaper#whats-new)
   - [KWGT Kustom Widget Maker](https://morphe-patches.software/?app=org.kustom.widget#whats-new)
@@ -78,6 +99,8 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Hello Kitty World](https://morphe-patches.software/?app=com.taptaptales.hellokittyandfriends#whats-new)
   - [Payback 3](https://morphe-patches.software/?app=net.apex_designs.pb3#whats-new)
   - [Solid Explorer](https://morphe-patches.software/?app=pl.solidexplorer2#whats-new)
+- **ZevroGD**
+  - [YouTube Music](https://morphe-patches.software/?app=com.google.android.apps.youtube.music#whats-new)
 
 ## December 23, 2026
 
@@ -87,7 +110,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Badminton 27](https://morphe-patches.software/?app=com.projecthibiya.badminton#whats-new)
   - [Lose Weight App for Men](https://morphe-patches.software/?app=menloseweight.loseweightappformen.weightlossformen#whats-new)
   - [Yoga for Weight Loss](https://morphe-patches.software/?app=yogaworkout.dailyyoga.go.weightloss.loseweight#whats-new)
-- [**Rahmanjimmy504**](https://morphe.software/add-source?github=rahmanjimmy504-code/Vector-Morphe-Patches)
+- [**Rahmanjimmy504 Vector**](https://morphe.software/add-source?github=rahmanjimmy504-code/Vector-Morphe-Patches)
   - [Vector Free](https://morphe-patches.software/?app=com.nekki.vector#whats-new)
 - [**VoidPanther0**](https://morphe.software/add-source?github=VoidPanther0/Morphe-Patches)
   - [eSewa](https://morphe-patches.software/?app=com.f1soft.esewa#whats-new)
