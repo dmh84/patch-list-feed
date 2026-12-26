@@ -43,12 +43,38 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 ## December 26, 2026
 
+### New Sources
+
+- [**Adebisi**](https://morphe.software/add-source?github=Adebiisi/morphe-patches)
+  - [CK Zombies](https://morphe-patches.software/?app=com.glu.android.zombsniper#whats-new)
+  - [CKZ Origins](https://morphe-patches.software/?app=com.glu.ckzombies2#whats-new)
+  - [Dead Crossing](https://morphe-patches.software/?app=com.feelingtouch.crossx#whats-new)
+- [**Taee0**](https://morphe.software/add-source?github=taee0/ForgePatches)
+  - [AdGuard](https://morphe-patches.software/?app=com.adguard.android#whats-new)
+
 ### New Apps
 
+- **Bearinmind**
+  - [Keys Cafe](https://morphe-patches.software/?app=com.samsung.android.keyscafe#whats-new)
+- **CallMeBeyonder**
+  - [The Movement Athlete](https://morphe-patches.software/?app=com.themovementathlete.app#whats-new)
 - **HaiGH-Space**
   - [Wikiloc - Trails of the World](https://morphe-patches.software/?app=com.wikiloc.wikilocandroid#whats-new)
+- **Mnhqngl**
+  - [Facebook AMD](https://morphe-patches.software/?app=com.facebook.katana#whats-new)
 - **Romphe**
   - [APKMirror Installer](https://morphe-patches.software/?app=com.apkmirror.helper.prod#whats-new)
+- **Semicoloncolonel Mobile**
+  - [Bookclubs](https://morphe-patches.software/?app=com.bookclubz#whats-new)
+  - [CARROT Weather](https://morphe-patches.software/?app=com.grailr.carrotweather#whats-new)
+  - [Fetch Rewards](https://morphe-patches.software/?app=com.fetchrewards.fetchrewards.hop#whats-new)
+  - [Groupon](https://morphe-patches.software/?app=com.groupon#whats-new)
+  - [iHeartRadio](https://morphe-patches.software/?app=com.clearchannel.iheartradio.controller#whats-new)
+  - [Krazy Coupon Lady](https://morphe-patches.software/?app=com.thekrazycouponlady.kcl#whats-new)
+  - [Newsweek](https://morphe-patches.software/?app=com.newsweek.androidapp#whats-new)
+  - [Xbox](https://morphe-patches.software/?app=com.microsoft.xboxone.smartglass#whats-new)
+- **Smtgpm**
+  - [French Coinche](https://morphe-patches.software/?app=com.eryodsoft.android.cards.coinche.lite#whats-new)
 
 ## December 25, 2026
 
@@ -280,8 +306,6 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Fabulous: Daily Habit Tracker](https://morphe-patches.software/?app=co.thefabulous.app#whats-new)
   - [KLWP Live Wallpaper Maker](https://morphe-patches.software/?app=org.kustom.wallpaper#whats-new)
   - [KWGT Kustom Widget Maker](https://morphe-patches.software/?app=org.kustom.widget#whats-new)
-- **Hemk651**
-  - [YouTube](https://morphe-patches.software/?app=com.google.android.youtube#whats-new)
 - **Hxreborn**
   - [clever-tanken](https://morphe-patches.software/?app=de.mobilesoftwareag.clevertanken#whats-new)
   - [Punto](https://morphe-patches.software/?app=com.meloni.punto.app#whats-new)
