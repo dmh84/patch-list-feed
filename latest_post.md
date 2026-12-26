@@ -59,6 +59,13 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Notebloc Scanner: PDF & OCR](https://morphe-patches.software/?app=com.notebloc.app#whats-new)
 - **Patapon888**
   - [Best Fiends](https://morphe-patches.software/?app=com.Seriously.BestFiends#whats-new)
+- **Rajdave69**
+  - [Track it](https://morphe-patches.software/?app=co.trkit.trackit#whats-new)
+- **Ryan-C-Official**
+  - [Google Flow](https://morphe-patches.software/?app=com.google.android.apps.labs.whisk#whats-new)
+- **Thebugsmith**
+  - [Collegia](https://morphe-patches.software/?app=com.anonymousaliens.cu#whats-new)
+  - [Imposter](https://morphe-patches.software/?app=com.sokak.imposter#whats-new)
 - **VoidPanther0**
   - [Foodmandu](https://morphe-patches.software/?app=com.app.foodmandu#whats-new)
   - [Hamrobazar](https://morphe-patches.software/?app=com.hamrobazar.android#whats-new)
@@ -237,8 +244,6 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Street View](https://morphe-patches.software/?app=com.google.android.street#whats-new)
 - [**Ashishsri2018 Drik Panchang**](https://morphe.software/add-source?github=Ashishsri2018/drikpanchang-patches)
   - [Hindu Calendar - Drik Panchang](https://morphe-patches.software/?app=com.drikp.core#whats-new)
-- [**Asphali0n**](https://morphe.software/add-source?github=Asphali0n/hogwarts-mystery-morphe-patches)
-  - [Harry Potter: Hogwarts Mystery](https://morphe-patches.software/?app=com.tinyco.potter#whats-new)
 - [**Azkiabenington Meitu**](https://morphe.software/add-source?github=azkiabenington/meitu-morphe-patches)
   - [Meitu](https://morphe-patches.software/?app=com.mt.mtxx.mtxx#whats-new)
 - [**Blaise0707**](https://morphe.software/add-source?github=Blaise0707/Banphimmode)
@@ -312,6 +317,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 - [**Rikunode Nicoid**](https://morphe.software/add-source?github=rikunode/nicoid-re-extra-patches)
   - [nicoid](https://morphe-patches.software/?app=com.sauzask.nicoid#whats-new)
 - [**Ryan-C-Official**](https://morphe.software/add-source?github=ryan-c-official/morphe-patches)
+  - [Google Flow](https://morphe-patches.software/?app=com.google.android.apps.labs.whisk#whats-new)
   - [Perplexity](https://morphe-patches.software/?app=ai.perplexity.app.android#whats-new)
 - [**Sanketkheni01**](https://morphe.software/add-source?github=sanketkheni01/morphe-muse-patches)
   - [Meta AI](https://morphe-patches.software/?app=com.facebook.aura#whats-new)
