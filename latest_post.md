@@ -45,11 +45,17 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 ### New Sources
 
+- [**Arcgon**](https://morphe.software/add-source?github=Daaarlis/Arcgon-Morphe)
+  - [Arc Search](https://morphe-patches.software/?app=company.thebrowser.arc#whats-new)
 - [**BetterClient**](https://morphe.software/add-source?github=betterclient/my-morphe-patches)
   - [Nothing X](https://morphe-patches.software/?app=com.nothing.smartcenter#whats-new)
 - [**ElectroUndead Voice**](https://morphe.software/add-source?github=ElectroUndead/gboard-voice-patches)
   - [Gboard](https://morphe-patches.software/?app=com.google.android.inputmethod.latin#whats-new)
   - [gboardsamsung.com.google.android.inputmethod.latin](https://morphe-patches.software/?app=gboardsamsung.com.google.android.inputmethod.latin#whats-new)
+- [**Gautam**](https://morphe.software/add-source?github=siddharthagautam/gautam-patches)
+  - [QR Scanner](https://morphe-patches.software/?app=github.w3apps.com.qrcode#whats-new)
+  - [Snapchat](https://morphe-patches.software/?app=com.snapchat.android#whats-new)
+  - [Vaporgram Photo & Video Editor](https://morphe-patches.software/?app=maa.vaporwave_editor_glitch_vhs_trippy#whats-new)
 - [**Lazargugleta**](https://morphe.software/add-source?github=lazargugleta/stremio-skip-intro)
   - [Stremio](https://morphe-patches.software/?app=com.stremio.one#whats-new)
 - [**Longhangoc**](https://morphe.software/add-source?github=longhangoc/yoosee-morphe-patches)
@@ -59,6 +65,8 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [BeReal](https://morphe-patches.software/?app=com.bereal.ft#whats-new)
 - [**SirKimochi**](https://morphe.software/add-source?github=SirKimochi/StressFreeX)
   - [X](https://morphe-patches.software/?app=com.twitter.android#whats-new)
+- [**YelloDuxx**](https://morphe.software/add-source?github=yelloduxx/duxxed-patches)
+  - [Едадил](https://morphe-patches.software/?app=com.edadeal.android#whats-new)
 
 ### New Apps
 
@@ -67,17 +75,28 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [The Weather Channel](https://morphe-patches.software/?app=com.weather.Weather#whats-new)
 - **Craft**
   - Quackify (Spotify package)
+- **HaiGH-Space**
+  - [Ambiance](https://morphe-patches.software/?app=co.thefab.ambiance#whats-new)
+  - [Clarify: Focus & Task Manager](https://morphe-patches.software/?app=co.thefab.tm#whats-new)
+- **Hxreborn**
+  - [Showly OSS](https://morphe-patches.software/?app=com.michaldrabik.showly_oss#whats-new)
 - **k4z3x0r**
   - [Booking](https://morphe-patches.software/?app=com.booking#whats-new)
 - **Kondratjev Morphe Patches - by Kindratiev**
   - [Hallouminati](https://morphe-patches.software/?app=app.hallouminati#whats-new)
 - **Pixincreate**
-  - com.athermobileapp
+  - [Ather](https://morphe-patches.software/?app=com.athermobileapp#whats-new)
   - [Nothing X](https://morphe-patches.software/?app=com.nothing.smartcenter#whats-new)
 - **Quetzalcoatl82**
   - [Fun Print](https://morphe-patches.software/?app=com.fun.mxw#whats-new)
+- **RikoDEV**
+  - [Blix](https://morphe-patches.software/?app=com.gazetki.gazetki#whats-new)
+  - [GG](https://morphe-patches.software/?app=pl.gadugadu#whats-new)
+  - [POLOmarket](https://morphe-patches.software/?app=pl.polomarket.android#whats-new)
 - **Taee0**
   - [AttaPoll](https://morphe-patches.software/?app=com.requapp.requ#whats-new)
+- **VoidPanther0**
+  - [Mobile Legends: Bang Bang](https://morphe-patches.software/?app=com.mobile.legends#whats-new)
 
 ## December 26, 2026
 
@@ -398,6 +417,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [IME Pay](https://morphe-patches.software/?app=com.swifttechnology.imepay#whats-new)
   - [Khalti](https://morphe-patches.software/?app=com.khalti#whats-new)
   - [MeroShare](https://morphe-patches.software/?app=com.meroshare.app#whats-new)
+  - [Mobile Legends: Bang Bang](https://morphe-patches.software/?app=com.mobile.legends#whats-new)
   - [myWorldLink](https://morphe-patches.software/?app=np.com.worldlink.worldlinkapp#whats-new)
   - [Nagarik App](https://morphe-patches.software/?app=com.yajtech.nagarikapp#whats-new)
   - [Ncell App](https://morphe-patches.software/?app=com.mventus.ncell.activity#whats-new)
