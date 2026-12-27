@@ -41,6 +41,44 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 ---
 
+## December 27, 2026
+
+### New Sources
+
+- [**BetterClient**](https://morphe.software/add-source?github=betterclient/my-morphe-patches)
+  - [Nothing X](https://morphe-patches.software/?app=com.nothing.smartcenter#whats-new)
+- [**ElectroUndead Voice**](https://morphe.software/add-source?github=ElectroUndead/gboard-voice-patches)
+  - [Gboard](https://morphe-patches.software/?app=com.google.android.inputmethod.latin#whats-new)
+  - [gboardsamsung.com.google.android.inputmethod.latin](https://morphe-patches.software/?app=gboardsamsung.com.google.android.inputmethod.latin#whats-new)
+- [**Lazargugleta**](https://morphe.software/add-source?github=lazargugleta/stremio-skip-intro)
+  - [Stremio](https://morphe-patches.software/?app=com.stremio.one#whats-new)
+- [**Longhangoc**](https://morphe.software/add-source?github=longhangoc/yoosee-morphe-patches)
+  - [Yoosee](https://morphe-patches.software/?app=com.yoosee#whats-new)
+- [**Schweitzerle**](https://morphe.software/add-source?github=Schweitzerle/schweizerle-studio)
+  - [Beeper](https://morphe-patches.software/?app=com.beeper.android#whats-new)
+  - [BeReal](https://morphe-patches.software/?app=com.bereal.ft#whats-new)
+- [**SirKimochi**](https://morphe.software/add-source?github=SirKimochi/StressFreeX)
+  - [X](https://morphe-patches.software/?app=com.twitter.android#whats-new)
+
+### New Apps
+
+- **Amfakh**
+  - [IQAir AirVisual](https://morphe-patches.software/?app=com.airvisual#whats-new)
+  - [The Weather Channel](https://morphe-patches.software/?app=com.weather.Weather#whats-new)
+- **Craft**
+  - Quackify (Spotify package)
+- **k4z3x0r**
+  - [Booking](https://morphe-patches.software/?app=com.booking#whats-new)
+- **Kondratjev Morphe Patches - by Kindratiev**
+  - [Hallouminati](https://morphe-patches.software/?app=app.hallouminati#whats-new)
+- **Pixincreate**
+  - com.athermobileapp
+  - [Nothing X](https://morphe-patches.software/?app=com.nothing.smartcenter#whats-new)
+- **Quetzalcoatl82**
+  - [Fun Print](https://morphe-patches.software/?app=com.fun.mxw#whats-new)
+- **Taee0**
+  - [AttaPoll](https://morphe-patches.software/?app=com.requapp.requ#whats-new)
+
 ## December 26, 2026
 
 ### New Sources
@@ -51,6 +89,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Dead Crossing](https://morphe-patches.software/?app=com.feelingtouch.crossx#whats-new)
 - [**Taee0**](https://morphe.software/add-source?github=taee0/ForgePatches)
   - [AdGuard](https://morphe-patches.software/?app=com.adguard.android#whats-new)
+  - [AttaPoll](https://morphe-patches.software/?app=com.requapp.requ#whats-new)
 
 ### New Apps
 
@@ -91,8 +130,6 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 ### New Sources
 
-- [**Caltcoder**](https://morphe.software/add-source?github=caltcoder/snapchat)
-  - [Snapchat](https://morphe-patches.software/?app=com.snapchat.android#whats-new)
 - [**Mahfujarr**](https://morphe.software/add-source?github=mahfujarr/morphe-google-photos)
   - [Google Photos](https://morphe-patches.software/?app=com.google.android.apps.photos#whats-new)
 - [**Markgyoni**](https://morphe.software/add-source?github=markgyoni/beeper-patches)
