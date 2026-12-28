@@ -41,6 +41,49 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 ---
 
+## December 28, 2026
+
+### New Sources
+
+- [**AW3090**](https://morphe.software/add-source?github=AW3090/AW3090-patches)
+  - [Apple Music](https://morphe-patches.software/?app=com.apple.android.music#whats-new)
+- [**BlueDragon4251**](https://morphe.software/add-source?github=BlueDragon4251/tiktok-patches-for-morphe)
+  - [TikTok](https://morphe-patches.software/?app=com.zhiliaoapp.musically#whats-new)
+- [**CtrlasAltas**](https://morphe.software/add-source?github=CtrlasAltas/Timey-Bus-Train-Timetables)
+  - [Timey](https://morphe-patches.software/?app=com.ntacticsoftware.rigapublictransport#whats-new)
+- [**Garnajee**](https://morphe.software/add-source?github=garnajee/gngpatch)
+  - [Free TV](https://morphe-patches.software/?app=net.oqee.androidmobile#whats-new)
+- [**Nuril**](https://morphe.software/add-source?github=l-Nuril-l/morphe-patches)
+  - [PC Remote](https://morphe-patches.software/?app=com.monect.portable#whats-new)
+- [**Rukh-Debug**](https://morphe.software/add-source?github=rukh-debug/morphy)
+  - [Waze](https://morphe-patches.software/?app=com.waze#whats-new)
+  - [YouTube Music](https://morphe-patches.software/?app=com.google.android.apps.youtube.music#whats-new)
+- [**Steeepaaaan**](https://morphe.software/add-source?github=steeepaaaan/pdalife-banner-remover)
+  - [Don't Starve Pocket](https://morphe-patches.software/?app=com.kleientertainment.doNotStarvePocket#whats-new)
+  - [Slime Rancher](https://morphe-patches.software/?app=com.playdigious.slimerancher#whats-new)
+  - [Subnautica](https://morphe-patches.software/?app=com.unknownworlds.subnautica#whats-new)
+  - [World of Goo 2](https://morphe-patches.software/?app=com.twodboy.wog2#whats-new)
+- [**W0nderh0y**](https://morphe.software/add-source?github=W0nderh0y/morphe-patches)
+  - [Flicker Meter](https://morphe-patches.software/?app=com.contechity.flicker_meter#whats-new)
+
+### New Apps
+
+- **Bensonheimer992**
+  - [Fully Kiosk Browser](https://morphe-patches.software/?app=de.ozerov.fully#whats-new)
+  - [School Planner](https://morphe-patches.software/?app=daldev.android.gradehelper#whats-new)
+- **Gitmyasm**
+  - [Xmind](https://morphe-patches.software/?app=net.xmind.doughnut#whats-new)
+- **HaiGH-Space**
+  - [VPN.lat](https://morphe-patches.software/?app=com.vpn.lat#whats-new)
+- **k4z3x0r**
+  - [Facebook Lite](https://morphe-patches.software/?app=com.facebook.lite#whats-new)
+  - [Google Maps](https://morphe-patches.software/?app=com.google.android.apps.maps#whats-new)
+  - [Instagram](https://morphe-patches.software/?app=com.instagram.android#whats-new)
+  - Quackify (Spotify package)
+  - [SoundCloud](https://morphe-patches.software/?app=com.soundcloud.android#whats-new)
+- **Smtgpm**
+  - [Exoty Belote](https://morphe-patches.software/?app=com.gampark.belote#whats-new)
+
 ## December 27, 2026
 
 ### New Sources
@@ -334,26 +377,26 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 - **Aaron**
 - [**Cookiemonster75**](https://morphe.software/add-source?github=Cookiemonster75/morphe-androidtv-patches-cookie)
   - [BBC iPlayer (Android TV)](https://morphe-patches.software/?app=bbc.iplayer.android#whats-new)
-  - [discovery+ | Stream TV Shows](https://morphe-patches.software/?app=com.discovery.dplay#whats-new)
+  - [discovery+ Android TV](https://morphe-patches.software/?app=com.discovery.dplay#whats-new)
   - [Disney+](https://morphe-patches.software/?app=com.disney.disneyplus#whats-new)
   - [ESPN](https://morphe-patches.software/?app=com.espn.score_center#whats-new)
   - [F1 TV](https://morphe-patches.software/?app=com.formulaone.production#whats-new)
   - [Fawesome](https://morphe-patches.software/?app=com.future.moviesByFawesomeAndroidTV#whats-new)
   - [HBO Max](https://morphe-patches.software/?app=com.wbd.hbomax#whats-new)
   - [Joyn](https://morphe-patches.software/?app=de.prosiebensat1digital.seventv#whats-new)
+  - [Mediaset Infinity Android TV](https://morphe-patches.software/?app=it.mediaset.infinitytv#whats-new)
   - [Mediaset Infinity España TV](https://morphe-patches.software/?app=tv.accedo.mitele_xdk#whats-new)
-  - [Mediaset Infinity Italia TV](https://morphe-patches.software/?app=it.mediaset.infinitytv#whats-new)
   - [Netflix (Android TV)](https://morphe-patches.software/?app=com.netflix.ninja#whats-new)
-  - [Paramount+](https://morphe-patches.software/?app=com.cbs.ott#whats-new)
+  - [Paramount+ Android TV](https://morphe-patches.software/?app=com.cbs.ott#whats-new)
   - [Peacock TV](https://morphe-patches.software/?app=com.peacocktv.peacockandroid#whats-new)
   - [PlutoTV](https://morphe-patches.software/?app=tv.pluto.android#whats-new)
   - [Prime Video (Android TV)](https://morphe-patches.software/?app=com.amazon.amazonvideo.livingroom#whats-new)
-  - [RaiPlay per Android TV](https://morphe-patches.software/?app=it.rainet.androidtv#whats-new)
-  - [RTÉ Player](https://morphe-patches.software/?app=com.twentyfouri.tvbridge.rte#whats-new)
+  - [RaiPlay Android TV](https://morphe-patches.software/?app=it.rainet.androidtv#whats-new)
+  - [RTÉ Player Android TV](https://morphe-patches.software/?app=com.twentyfouri.tvbridge.rte#whats-new)
   - [Tubi](https://morphe-patches.software/?app=com.tubitv#whats-new)
   - [Twitch](https://morphe-patches.software/?app=tv.twitch.android.app#whats-new)
   - [ViX](https://morphe-patches.software/?app=com.univision.prendetv#whats-new)
-  - [Xumo Play](https://morphe-patches.software/?app=com.xumo.xumo.tv#whats-new)
+  - [Xumo Play Android TV](https://morphe-patches.software/?app=com.xumo.xumo.tv#whats-new)
   - [YouTube for Android TV](https://morphe-patches.software/?app=com.google.android.youtube.tv#whats-new)
   - [YouTube TV](https://morphe-patches.software/?app=com.google.android.youtube.tvunplugged#whats-new)
 - [**Darkfakinaway69 Files**](https://morphe.software/add-source?github=darkfakinaway69/files-by-google-for-byd-destroyer)
