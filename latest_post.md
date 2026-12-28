@@ -95,6 +95,8 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [POLOmarket](https://morphe-patches.software/?app=pl.polomarket.android#whats-new)
 - **Taee0**
   - [AttaPoll](https://morphe-patches.software/?app=com.requapp.requ#whats-new)
+- **TedCook94**
+  - [PDGA Live](https://morphe-patches.software/?app=com.pdga.mobile#whats-new)
 - **VoidPanther0**
   - [Mobile Legends: Bang Bang](https://morphe-patches.software/?app=com.mobile.legends#whats-new)
 
