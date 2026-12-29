@@ -71,6 +71,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [デレステ](https://morphe-patches.software/?app=jp.co.bandainamcoent.BNEI0242#whats-new)
 - **Sabrina-Moonlight**
   - [App For Children](https://morphe-patches.software/?app=com.tappyhappy.appforchildren#whats-new)
+  - [GlassOS Widgets](https://morphe-patches.software/?app=com.dci.dev.oswidgets#whats-new)
   - [Peekaboo Kids](https://morphe-patches.software/?app=com.tappyhappy.peekaboo#whats-new)
 
 ## December 28, 2026
