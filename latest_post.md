@@ -41,6 +41,30 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 ---
 
+## December 30, 2026
+
+### New Source
+
+- [**Cxlmkidzz**](https://morphe.software/add-source?github=cxlmkidzz/gtasa-documents-provider-patch)
+  - [GTA: San Andreas](https://morphe-patches.software/?app=com.rockstargames.gtasa#whats-new)
+
+### New Apps
+
+- **Akkay-Dev**
+  - [AdGuard VPN](https://morphe-patches.software/?app=com.adguard.vpn#whats-new)
+- **CallMeBeyonder**
+  - [Day One](https://morphe-patches.software/?app=com.dayoneapp.dayone#whats-new)
+- **Franticg33k patches**
+  - [Ludo World](https://morphe-patches.software/?app=com.tencent.ludosuperstar#whats-new)
+- **Frednickler**
+  - [ASR Voice Recorder](https://morphe-patches.software/?app=com.nll.asr#whats-new)
+- **KoenHHH**
+  - [AdAway](https://morphe-patches.software/?app=org.adaway#whats-new)
+- **Sircoderin**
+  - [OpenLumen](https://morphe-patches.software/?app=com.openlumen#whats-new)
+- **Toidicakhia**
+  - [T2S: Text to Voice/Read Aloud](https://morphe-patches.software/?app=hesoft.T2S#whats-new)
+
 ## December 29, 2026
 
 ### New Sources
@@ -64,7 +88,10 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [YouTube](https://morphe-patches.software/?app=com.google.android.youtube#whats-new)
 - [**JibrilFr**](https://morphe.software/add-source?github=JibrilFr/truequeue)
   - [YouTube Music](https://morphe-patches.software/?app=com.google.android.apps.youtube.music#whats-new)
+- [**Jxjoel**](https://morphe.software/add-source?github=jxjoel/delens)
+  - [Google Lens](https://morphe-patches.software/?app=com.google.ar.lens#whats-new)
 - [**KoenHHH**](https://morphe.software/add-source?github=KoenHHH/Morphe-Patches)
+  - [AdAway](https://morphe-patches.software/?app=org.adaway#whats-new)
   - [BCR-GUI](https://morphe-patches.software/?app=com.github.nicorac.bcrgui#whats-new)
 - [**Kvmy666**](https://morphe.software/add-source?github=kvmy666/gboardplus-patches)
   - [Gboard](https://morphe-patches.software/?app=com.google.android.inputmethod.latin#whats-new)
@@ -93,6 +120,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 - **Akkay-Dev**
   - [SAI](https://morphe-patches.software/?app=com.mtv.sai#whats-new)
 - **CallMeBeyonder**
+  - [RP Diet](https://morphe-patches.software/?app=com.rp.rpdiet#whats-new)
   - [TrainHeroic](https://morphe-patches.software/?app=com.TrainHeroic.TrainHeroic#whats-new)
 - **Ch4s3r**
   - [Pizzapp](https://morphe-patches.software/?app=fisico.pizzapp#whats-new)
@@ -115,6 +143,8 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Visitenkarte](https://morphe-patches.software/?app=com.example.visitenkarte#whats-new)
   - [WORD](https://morphe-patches.software/?app=com.microsoft.office.word#whats-new)
   - [ZOOBA](https://morphe-patches.software/?app=com.wildlife.games.battle.royale.free.zooba#whats-new)
+- **Nuril**
+  - [ReWord: Learn English Language](https://morphe-patches.software/?app=ru.poas.englishwords#whats-new)
 - **Sabrina-Moonlight**
   - [App For Children](https://morphe-patches.software/?app=com.tappyhappy.appforchildren#whats-new)
   - [Foldy](https://morphe-patches.software/?app=app.foldy.widgets#whats-new)
@@ -128,6 +158,8 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [CBC Gem: Movies, TV & Live](https://morphe-patches.software/?app=ca.cbc.android.cbctv#whats-new)
   - [The Weather Network](https://morphe-patches.software/?app=com.pelmorex.WeatherEyeAndroid#whats-new)
 - **Toidicakhia**
+  - [TV360](https://morphe-patches.software/?app=com.viettel.tv360#whats-new)
+  - [TV360 SmartTV](https://morphe-patches.software/?app=com.viettel.tv360.tv#whats-new)
   - [VTV Go for Smart TV](https://morphe-patches.software/?app=vn.vtv.vtvgotv#whats-new)
 - **VoidPanther0**
   - [Vianet](https://morphe-patches.software/?app=com.app.vianet#whats-new)
@@ -158,6 +190,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [X Enhanced](https://morphe-patches.software/?app=com.twitter.android#whats-new)
 - [**Nuril**](https://morphe.software/add-source?github=l-Nuril-l/morphe-patches)
   - [PC Remote](https://morphe-patches.software/?app=com.monect.portable#whats-new)
+  - [ReWord: Learn English Language](https://morphe-patches.software/?app=ru.poas.englishwords#whats-new)
 - [**Rukh-Debug**](https://morphe.software/add-source?github=rukh-debug/morphy)
   - [Waze](https://morphe-patches.software/?app=com.waze#whats-new)
   - [YouTube Music](https://morphe-patches.software/?app=com.google.android.apps.youtube.music#whats-new)
@@ -201,8 +234,6 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - GymRat
 - **Legendsciber**
   - [Aliens vs. Pinball](https://morphe-patches.software/?app=com.zenstudios.alienpinball#whats-new)
-- **Ryan-C-Official**
-  - [GitHub](https://morphe-patches.software/?app=com.github.android#whats-new)
 - **Sabrina-Moonlight**
   - [Glassify Widgets](https://morphe-patches.software/?app=com.mahmoudzadah.glassifywidgets#whats-new)
   - [Themezy](https://morphe-patches.software/?app=ai.starvia.theme.widget.icon.customize#whats-new)
@@ -481,10 +512,6 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Moja Biedronka](https://morphe-patches.software/?app=pl.jmpolska.clos0.mojabiedronka#whats-new)
   - [Onet](https://morphe-patches.software/?app=pl.onet.poczta#whats-new)
   - [WP Poczta](https://morphe-patches.software/?app=pl.wp.wppoczta#whats-new)
-- **Ryan-C-Official**
-  - [Google Flow](https://morphe-patches.software/?app=com.google.android.apps.labs.whisk#whats-new)
-  - [Google Photos](https://morphe-patches.software/?app=com.google.android.apps.photos#whats-new)
-  - [Wispr Flow](https://morphe-patches.software/?app=com.wispr.flowapp#whats-new)
 - **Thebugsmith**
   - [Collegia](https://morphe-patches.software/?app=com.anonymousaliens.cu#whats-new)
   - [Imposter](https://morphe-patches.software/?app=com.sokak.imposter#whats-new)
