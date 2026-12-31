@@ -43,18 +43,51 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 ## December 30, 2026
 
-### New Source
+### New Sources
 
+- [**Annalhq**](https://morphe.software/add-source?github=annalhq/prism-morphe-patches)
+  - [NewX](https://morphe-patches.software/?app=com.twitter.android#whats-new)
 - [**Cxlmkidzz**](https://morphe.software/add-source?github=cxlmkidzz/gtasa-documents-provider-patch)
   - [GTA: San Andreas](https://morphe-patches.software/?app=com.rockstargames.gtasa#whats-new)
+- [**Dhananjaipai**](https://morphe.software/add-source?github=dhananjaipai/morphe-patches)
+  - [__universal__](https://morphe-patches.software/?app=__universal__#whats-new)
+  - [CallReel](https://morphe-patches.software/?app=io.github.fluxism.callreel#whats-new)
+  - [PocketPal](https://morphe-patches.software/?app=com.pocketpalai#whats-new)
+- [**KillaKev**](https://morphe.software/add-source?github=KillaKev/plex-subtitle-fix)
+  - [Plex](https://morphe-patches.software/?app=com.plexapp.android#whats-new)
+- [**NeKoOuO**](https://morphe.software/add-source?github=NeKoOuO/netflix-dual-subs-patches)
+  - [Netflix](https://morphe-patches.software/?app=com.netflix.mediaclient#whats-new)
+- [**Om-Mapari**](https://morphe.software/add-source?github=om-mapari/Gboard-Clink)
+  - [Gboard](https://morphe-patches.software/?app=com.google.android.inputmethod.latin#whats-new)
+- [**PilaScat**](https://morphe.software/add-source?github=PilaScat/pilascat-morphe-patches)
+  - [3B Meteo](https://morphe-patches.software/?app=com.Meteosolutions.Meteo3b#whats-new)
+  - [WetterOnline](https://morphe-patches.software/?app=de.wetteronline.wetterapp#whats-new)
+  - [X](https://morphe-patches.software/?app=com.twitter.android#whats-new)
+- [**Vaas1k**](https://morphe.software/add-source?github=vaas1k/morphe-patches)
+  - [VK Video](https://morphe-patches.software/?app=com.vk.vkvideo#whats-new)
+  - [VK Video for Android TV](https://morphe-patches.software/?app=com.vk.tv#whats-new)
+  - [VKontakte](https://morphe-patches.software/?app=com.vkontakte.android#whats-new)
+  - [YouTube](https://morphe-patches.software/?app=com.google.android.youtube#whats-new)
 
 ### New Apps
 
+- **70ny0**
+  - [Folha de S.Paulo](https://morphe-patches.software/?app=br.com.folha.app#whats-new)
+- **aapam**
+  - [Sun NXT](https://morphe-patches.software/?app=com.suntv.sunnxt#whats-new)
+  - [TeraBox](https://morphe-patches.software/?app=com.dubox.drive#whats-new)
 - **Akkay-Dev**
   - [AdGuard VPN](https://morphe-patches.software/?app=com.adguard.vpn#whats-new)
+- **Bensmithgb53**
+  - [Keep Notes](https://morphe-patches.software/?app=com.google.android.keep#whats-new)
+  - [Pixel Camera](https://morphe-patches.software/?app=com.google.android.GoogleCamera#whats-new)
 - **CallMeBeyonder**
   - [Day One](https://morphe-patches.software/?app=com.dayoneapp.dayone#whats-new)
+- **Ch4s3r**
+  - [Beeper](https://morphe-patches.software/?app=com.beeper.android#whats-new)
+  - [Recipe Keeper](https://morphe-patches.software/?app=com.tudorspan.recipekeeper#whats-new)
 - **Franticg33k patches**
+  - [0Roaming](https://morphe-patches.software/?app=com.redteamobile.roaming#whats-new)
   - [Ludo World](https://morphe-patches.software/?app=com.tencent.ludosuperstar#whats-new)
 - **Frednickler**
   - [ASR Voice Recorder](https://morphe-patches.software/?app=com.nll.asr#whats-new)
@@ -62,8 +95,12 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [AdAway](https://morphe-patches.software/?app=org.adaway#whats-new)
 - **Sircoderin**
   - [OpenLumen](https://morphe-patches.software/?app=com.openlumen#whats-new)
+- **Taee0**
+  - [Redact](https://morphe-patches.software/?app=dev.redact.app#whats-new)
 - **Toidicakhia**
   - [T2S: Text to Voice/Read Aloud](https://morphe-patches.software/?app=hesoft.T2S#whats-new)
+- **Yair-654**
+  - [MySudo](https://morphe-patches.software/?app=com.anonyome.mysudo#whats-new)
 
 ## December 29, 2026
 
@@ -294,6 +331,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 - [**Ursus-lv**](https://morphe.software/add-source?github=ursus-lv/waze-patches)
   - [Waze](https://morphe-patches.software/?app=com.waze#whats-new)
 - [**Yair-654**](https://morphe.software/add-source?github=yair-654/Yairs-Morphe-Patches)
+  - [MySudo](https://morphe-patches.software/?app=com.anonyome.mysudo#whats-new)
   - [RunCam](https://morphe-patches.software/?app=com.runcam.runcam#whats-new)
 - [**YelloDuxx**](https://morphe.software/add-source?github=yelloduxx/duxxed-patches)
   - [Едадил](https://morphe-patches.software/?app=com.edadeal.android#whats-new)
@@ -354,6 +392,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 - [**Taee0**](https://morphe.software/add-source?github=taee0/ForgePatches)
   - [AdGuard](https://morphe-patches.software/?app=com.adguard.android#whats-new)
   - [AttaPoll](https://morphe-patches.software/?app=com.requapp.requ#whats-new)
+  - [Redact](https://morphe-patches.software/?app=dev.redact.app#whats-new)
 
 ### New Apps
 
