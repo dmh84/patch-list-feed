@@ -84,10 +84,16 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 - **KoenHHH**
   - [Amaze File Manager](https://morphe-patches.software/?app=com.amaze.filemanager#whats-new)
   - [WiFiAnalyzer](https://morphe-patches.software/?app=com.vrem.wifianalyzer#whats-new)
+- **Mben25**
+  - [WIN by inwi](https://morphe-patches.software/?app=ma.inwi.win#whats-new)
 - **PilaScat**
+  - [Bloomberg](https://morphe-patches.software/?app=com.bloomberg.android.plus#whats-new)
+  - [Financial Times](https://morphe-patches.software/?app=com.ft.news#whats-new)
   - [Reuters](https://morphe-patches.software/?app=com.thomsonreuters.reuters#whats-new)
+  - [The Guardian](https://morphe-patches.software/?app=com.guardian#whats-new)
   - [The New York Times](https://morphe-patches.software/?app=com.nytimes.android#whats-new)
   - [The Wall Street Journal](https://morphe-patches.software/?app=wsj.reader_sp#whats-new)
+  - [The Washington Post](https://morphe-patches.software/?app=com.washingtonpost.android#whats-new)
 - **Sabrina-Moonlight**
   - [Muviz Widgets](https://morphe-patches.software/?app=com.sparkine.widgets#whats-new)
   - [WidgetPro](https://morphe-patches.software/?app=com.orbit.widgets#whats-new)
@@ -95,6 +101,8 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [discovery+](https://morphe-patches.software/?app=com.discovery.discoveryplus.mobile#whats-new)
   - [Fawesome](https://morphe-patches.software/?app=com.future.moviesByFawesomeAndroidTV#whats-new)
   - [Xumo Play](https://morphe-patches.software/?app=com.xumo.xumo.tv#whats-new)
+- **XTapped**
+  - [Paisa](https://morphe-patches.software/?app=dev.hemanths.paisa#whats-new)
 
 ## December 30, 2026
 
@@ -116,9 +124,13 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Gboard](https://morphe-patches.software/?app=com.google.android.inputmethod.latin#whats-new)
 - [**PilaScat**](https://morphe.software/add-source?github=PilaScat/pilascat-morphe-patches)
   - [3B Meteo](https://morphe-patches.software/?app=com.Meteosolutions.Meteo3b#whats-new)
+  - [Bloomberg](https://morphe-patches.software/?app=com.bloomberg.android.plus#whats-new)
+  - [Financial Times](https://morphe-patches.software/?app=com.ft.news#whats-new)
   - [Reuters](https://morphe-patches.software/?app=com.thomsonreuters.reuters#whats-new)
+  - [The Guardian](https://morphe-patches.software/?app=com.guardian#whats-new)
   - [The New York Times](https://morphe-patches.software/?app=com.nytimes.android#whats-new)
   - [The Wall Street Journal](https://morphe-patches.software/?app=wsj.reader_sp#whats-new)
+  - [The Washington Post](https://morphe-patches.software/?app=com.washingtonpost.android#whats-new)
   - [WetterOnline](https://morphe-patches.software/?app=de.wetteronline.wetterapp#whats-new)
   - [X](https://morphe-patches.software/?app=com.twitter.android#whats-new)
 - [**Vaas1k**](https://morphe.software/add-source?github=vaas1k/morphe-patches)
