@@ -41,6 +41,28 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
 
 ---
 
+## January 2, 2027
+
+### New Source
+
+- [**jJabbink**](https://morphe.software/add-source?github=jabbink/nu-nl-patches-morphe)
+  - [NU.nl](https://morphe-patches.software/?app=nl.sanomamedia.android.nu#whats-new)
+
+### New Apps
+
+- **aapam**
+  - [IDFC FIRST Bank](https://morphe-patches.software/?app=com.idfcfirstbank.optimus#whats-new)
+- **Ch4s3r**
+  - [Napper](https://morphe-patches.software/?app=com.napper#whats-new)
+- **iAmGodKiller**
+  - [Maglev](https://morphe-patches.software/?app=com.maglev#whats-new)
+- **KoenHHH**
+  - [Universal Copy](https://morphe-patches.software/?app=com.camel.corp.universalcopy#whats-new)
+- **Sabrina-Moonlight**
+  - [Magic Widgets](https://morphe-patches.software/?app=com.photowidgets.magicwidgets#whats-new)
+- **Stylus**
+  - [Rampage Road](https://morphe-patches.software/?app=com.linebyline.rampageroad#whats-new)
+
 ## January 1, 2027
 
 ### New Sources
@@ -94,7 +116,6 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Arty Mouse Colors](https://morphe-patches.software/?app=com.taptaptales.artymousecolors#whats-new)
   - [Play and Learn with Kitty](https://morphe-patches.software/?app=com.taptaptales.playandlearnwithkitty#whats-new)
   - [Shape Widgets](https://morphe-patches.software/?app=com.shapely.widgets#whats-new)
-  - [ThemePack Icon Changer](https://morphe-patches.software/?app=com.iconchanger.widget.theme.shortcut#whats-new)
   - [Widgeet](https://morphe-patches.software/?app=art.widgeet.android#whats-new)
   - [WidgetHub](https://morphe-patches.software/?app=com.yooashu.widgethub#whats-new)
   - [Widgetify](https://morphe-patches.software/?app=com.mayone.widgetify#whats-new)
@@ -108,6 +129,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [purp](https://morphe-patches.software/?app=com.hubolabs.hubo#whats-new)
 - **Toidicakhia**
   - [Chess DNA](https://morphe-patches.software/?app=com.base69a04516fd2be6e9fdd5fbde.app#whats-new)
+  - [IQChess](https://morphe-patches.software/?app=org.iqchess.iqchess#whats-new)
   - [WiFi Map](https://morphe-patches.software/?app=io.wifimap.wifimap#whats-new)
   - [Zalo](https://morphe-patches.software/?app=com.zing.zalo#whats-new)
 
@@ -290,6 +312,7 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [DAVx5](https://morphe-patches.software/?app=at.bitfire.davdroid#whats-new)
   - [GPTMobile](https://morphe-patches.software/?app=dev.chungjungsoo.gptmobile#whats-new)
   - [Key Mapper](https://morphe-patches.software/?app=io.github.sds100.keymapper#whats-new)
+  - [Universal Copy](https://morphe-patches.software/?app=com.camel.corp.universalcopy#whats-new)
   - [WiFiAnalyzer](https://morphe-patches.software/?app=com.vrem.wifianalyzer#whats-new)
 - [**Kvmy666**](https://morphe.software/add-source?github=kvmy666/gboardplus-patches)
   - [Gboard](https://morphe-patches.software/?app=com.google.android.inputmethod.latin#whats-new)
@@ -563,8 +586,6 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - [Keys Cafe](https://morphe-patches.software/?app=com.samsung.android.keyscafe#whats-new)
 - **CallMeBeyonder**
   - [The Movement Athlete](https://morphe-patches.software/?app=com.themovementathlete.app#whats-new)
-- **HaiGH-Space**
-  - [Wikiloc - Trails of the World](https://morphe-patches.software/?app=com.wikiloc.wikilocandroid#whats-new)
 - **Jaydenluuuu-Sys**
   - [Gboard](https://morphe-patches.software/?app=com.google.android.inputmethod.latin#whats-new)
   - Quackify (Spotify package)
@@ -585,8 +606,6 @@ To keep the post useful and easy to maintain, this section focuses on recent upd
   - Pepper.com
   - Preisjäger
   - PromoDescuentos
-- **Romphe**
-  - [APKMirror Installer](https://morphe-patches.software/?app=com.apkmirror.helper.prod#whats-new)
 - **Smtgpm**
   - [French Coinche](https://morphe-patches.software/?app=com.eryodsoft.android.cards.coinche.lite#whats-new)
 - **WunderWungiel**
